@@ -1,0 +1,22 @@
+Scenario,Restaurant ID,Restaurant Name,City,Locality,Cuisines,Price range,price_match,Aggregate rating,Votes,match_score
+1. North Indian in New Delhi,463,Karim's,New Delhi,Jama Masjid,"Mughlai, North Indian",2,True,4.0,4689,0.8145
+1. North Indian in New Delhi,9834,Shikhara,New Delhi,Greater Kailash (GK) 1,"North Indian, Mughlai",2,True,4.2,237,0.7745
+1. North Indian in New Delhi,18260641,Dilli BC,New Delhi,Greater Kailash (GK) 2,"North Indian, Mughlai",2,True,4.1,267,0.7724
+1. North Indian in New Delhi,1777,Rajinder Da Dhaba,New Delhi,Safdarjung,"North Indian, Mughlai, Chinese",2,True,4.3,3530,0.7636
+1. North Indian in New Delhi,18363787,The Culinary Pitaara,New Delhi,Defence Colony,"North Indian, Chinese",2,True,4.2,95,0.7598
+2. Chinese in Bangalore,18439634,ECHOES Koramangala,Bangalore,Koramangala 5th Block,"Continental, American, Italian, North Indian, Chinese, Cafe",2,True,4.7,276,0.6624
+3. Budget High-Rated (New Delhi),310143,Naturals Ice Cream,New Delhi,Connaught Place,Ice Cream,1,True,4.9,2620,0.973
+3. Budget High-Rated (New Delhi),4249,Wenger's,New Delhi,Connaught Place,"Bakery, Fast Food, Desserts",1,True,4.3,3591,0.954
+3. Budget High-Rated (New Delhi),4631,Andhra Bhavan,New Delhi,Feroze Shah Road,"South Indian, Andhra",1,True,4.2,3010,0.9472
+3. Budget High-Rated (New Delhi),301114,Wenger's Deli,New Delhi,Connaught Place,"Bakery, Desserts, Fast Food",1,True,4.3,1457,0.9395
+3. Budget High-Rated (New Delhi),6075,Sita Ram Diwan Chand,New Delhi,Paharganj,Street Food,1,True,4.3,1317,0.9379
+4. Premium High-Rated (Global),51705,Toit,Bangalore,Indiranagar,"Italian, American, Pizza",4,True,4.8,10934,0.992
+4. Premium High-Rated (Global),2004,Indian Accent - The Manor,New Delhi,Friends Colony,Modern Indian,4,True,4.9,1934,0.9681
+4. Premium High-Rated (Global),17092293,Bern's Steak House,Tampa Bay,Hyde Park,"American, Desserts, Steak",4,True,4.7,3157,0.968
+4. Premium High-Rated (Global),58268,The Fatty Bao - Asian Gastro Bar,Bangalore,Indiranagar,Asian,4,True,4.7,2369,0.9633
+4. Premium High-Rated (Global),208850,Tresind - Nassima Royal Hotel,Dubai,"Nassima Royal Hotel, Trade Centre Area",Indian,4,True,4.9,1352,0.9623
+5. Multi-Cuisine Italian+Continental (New Delhi),307490,Summer House Cafe,New Delhi,Hauz Khas,"Italian, Continental",3,True,4.1,1823,0.9351
+5. Multi-Cuisine Italian+Continental (New Delhi),18386761,Roadhouse Cafe,New Delhi,Greater Kailash (GK) 1,"Continental, Italian",3,True,4.1,68,0.8823
+5. Multi-Cuisine Italian+Continental (New Delhi),307113,Diggin,New Delhi,Anand Lok,"Italian, Continental, Cafe",3,True,4.2,2131,0.8591
+5. Multi-Cuisine Italian+Continental (New Delhi),306476,AMPM Caf�� & Bar,New Delhi,Rajouri Garden,"Continental, Italian, American",3,True,4.1,1980,0.8539
+5. Multi-Cuisine Italian+Continental (New Delhi),1614,Big Chill,New Delhi,Khan Market,"Italian, Continental, European, Cafe",3,True,4.5,4986,0.8355

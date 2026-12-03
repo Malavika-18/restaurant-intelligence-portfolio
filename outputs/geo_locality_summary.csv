@@ -1,0 +1,1209 @@
+Locality,total_restaurants,avg_price_range,pct_online_delivery,pct_table_booking,rated_count,avg_rating_rated
+Connaught Place,122,2.6,42.6,44.3,119,3.78
+Rajouri Garden,99,2.2,45.5,34.3,98,3.629
+Shahdara,87,1.14,0.0,0.0,41,3.0
+Defence Colony,86,1.93,57.0,27.9,79,3.495
+Malviya Nagar,85,1.78,76.5,10.6,85,3.428
+Pitampura,85,1.47,48.2,3.5,77,3.169
+Mayur Vihar Phase 1,84,1.3,26.2,4.8,57,2.986
+Rajinder Nagar,81,1.43,46.9,6.2,78,3.056
+Safdarjung,80,1.68,35.0,8.8,69,3.248
+Satyaniketan,79,1.62,43.0,10.1,78,3.527
+Krishna Nagar,77,1.27,9.1,1.3,47,3.113
+Sector 62,76,1.42,26.3,3.9,49,3.033
+Karol Bagh,76,1.57,42.1,14.5,72,3.242
+Sector 18,75,2.13,68.0,37.3,75,3.371
+Hauz Khas,74,1.54,36.5,9.5,57,3.254
+Kalkaji,73,1.38,41.1,2.7,70,3.117
+Sector 15,71,1.38,19.7,5.6,57,3.258
+DLF Phase 3,69,1.43,66.7,2.9,69,3.201
+Mahipalpur,69,1.46,2.9,10.1,25,2.96
+Mukherjee Nagar,68,1.07,2.9,0.0,24,3.008
+Chandni Chowk,67,1.12,1.5,0.0,55,3.358
+Shalimar Bagh,67,1.22,14.9,0.0,46,3.161
+Greater Kailash (GK) 1,66,2.21,62.1,24.2,66,3.697
+Greater Kailash (GK) 2,66,2.18,56.1,33.3,66,3.553
+Kamla Nagar,65,1.45,30.8,7.7,62,3.455
+Delhi University-GTB Nagar,65,1.46,38.5,12.3,54,3.296
+Paharganj,64,1.69,7.8,20.3,60,2.998
+MG Road,63,1.7,20.6,11.1,31,3.271
+Vasundhara Enclave,62,1.1,3.2,0.0,17,3.053
+Jail Road,61,1.21,24.6,3.3,50,3.122
+Tilak Nagar,61,1.16,4.9,0.0,28,3.071
+Sector 72,61,1.44,18.0,3.3,26,3.031
+Najafgarh,60,1.07,0.0,3.3,1,2.9
+Vikaspuri,60,1.35,10.0,6.7,56,3.068
+Palam,60,1.2,1.7,0.0,12,2.9
+Punjabi Bagh,60,1.9,60.0,23.3,60,3.393
+Uttam Nagar,59,1.08,25.4,0.0,35,2.906
+Sector 56,59,1.41,22.0,1.7,33,3.021
+Laxmi Nagar,58,1.33,36.2,0.0,53,3.042
+Jangpura,57,1.33,31.6,3.5,35,3.117
+Dilshad Garden,57,1.33,15.8,1.8,32,3.047
+East of Kailash,56,1.36,26.8,1.8,26,3.077
+Kirti Nagar,56,1.77,25.0,21.4,56,3.091
+Paschim Vihar,56,1.39,58.9,1.8,56,3.148
+Naraina,54,1.15,5.6,1.9,26,3.008
+Sector 110,53,1.64,41.5,9.4,36,3.017
+Sector 14,52,1.42,23.1,7.7,45,3.002
+Sector 31,52,1.37,32.7,3.8,39,3.164
+Subhash Nagar,51,1.12,2.0,2.0,18,3.028
+East Patel Nagar,50,1.52,34.0,12.0,41,3.229
+Palam Vihar,49,1.31,4.1,2.0,16,3.012
+Preet Vihar,49,1.37,26.5,8.2,30,3.133
+Netaji Subhash Place,48,1.65,45.8,12.5,48,3.529
+Sector 41,48,1.54,45.8,0.0,33,3.152
+Rohini,48,1.54,64.6,8.3,48,3.352
+New Friends Colony,47,1.57,19.1,6.4,34,3.126
+IP Extension,47,1.3,29.8,8.5,28,3.061
+Sector 29,47,2.57,27.7,55.3,44,3.814
+Janakpuri,46,1.74,76.1,10.9,46,3.315
+Vijay Nagar,46,1.8,28.3,8.7,46,3.663
+Green Park,46,1.83,39.1,23.9,34,3.294
+Chittaranjan Park,46,1.52,30.4,8.7,36,3.131
+Sector 37,45,1.36,28.9,8.9,31,3.394
+Khan Market,44,2.7,29.5,34.1,43,3.802
+Munirka,43,1.26,11.6,2.3,22,3.041
+Daryaganj,43,1.37,7.0,4.7,24,3.288
+Sector 132,43,1.4,11.6,2.3,14,2.943
+Lajpat Nagar 1,42,1.24,42.9,2.4,19,3.126
+Sohna Road,42,1.88,54.8,19.0,42,3.262
+Civil Lines,42,2.17,14.3,7.1,35,3.537
+Anand Vihar,42,1.38,16.7,0.0,27,3.281
+South Extension 2,41,1.76,24.4,12.2,34,3.329
+Nangloi,41,1.02,0.0,0.0,0,
+"Cyber Hub, DLF Cyber City",41,2.8,51.2,53.7,41,3.861
+Old Railway Road,41,1.41,12.2,2.4,36,3.092
+Moti Nagar,40,1.4,7.5,5.0,23,3.222
+Sector 45,40,1.35,30.0,0.0,19,3.153
+Janpath,39,2.21,17.9,33.3,33,3.573
+Gujranwala Town,39,1.36,2.6,2.6,24,3.275
+GTB Nagar,38,1.53,15.8,10.5,18,3.361
+Greater Noida,38,1.53,39.5,13.2,24,2.95
+R K Puram,38,1.34,28.9,2.6,16,3.175
+"The Great India Place, Sector 38",37,2.0,21.6,24.3,31,3.158
+Udyog Vihar,37,1.49,21.6,2.7,13,3.023
+Sector 50,37,1.7,45.9,13.5,30,2.963
+Tagore Garden,36,1.33,22.2,8.3,21,3.281
+Vivek Vihar,36,1.19,25.0,0.0,23,3.1
+Ashok Vihar Phase 1,36,1.36,13.9,2.8,20,3.09
+Saket,36,1.69,27.8,13.9,32,3.256
+Vasant Vihar,36,1.56,27.8,8.3,24,3.271
+Sainik Farms,35,1.14,14.3,0.0,10,2.75
+Geeta Colony,34,1.21,0.0,0.0,15,3.08
+Alaknanda,32,1.38,28.1,0.0,24,3.129
+Mayur Vihar Phase 3,32,1.28,6.2,6.2,20,2.945
+Chanakyapuri,32,1.84,6.2,18.8,28,3.086
+Nehru Place,32,1.53,25.0,12.5,25,3.196
+Sector 17,31,1.35,12.9,3.2,10,2.97
+"DLF Mall of India, Sector 18,  Noida",31,2.23,38.7,32.3,31,3.842
+Lodhi Colony,31,2.03,25.8,32.3,30,3.29
+Sushant Lok,30,1.77,50.0,3.3,25,3.496
+Sector 12,30,1.43,26.7,6.7,14,2.943
+"Logix City Centre, Sector 32, Noida",30,1.57,26.7,0.0,19,3.021
+Mayur Vihar Phase 2,29,1.24,34.5,3.4,26,3.135
+Sector 16,28,1.36,17.9,3.6,16,3.212
+Sector 51,28,1.61,28.6,3.6,11,3.145
+Shakarpur,27,1.15,0.0,0.0,7,2.943
+DLF Phase 1,27,1.78,44.4,0.0,23,3.352
+Golf Course Road,27,2.44,63.0,29.6,27,3.559
+"Pacific Mall, Tagore Garden",27,1.74,14.8,18.5,23,3.196
+"V3S Mall, Laxmi Nagar",26,1.77,42.3,23.1,26,2.819
+Shahpur Jat,26,2.23,73.1,23.1,26,3.715
+Sarita Vihar,26,1.23,7.7,0.0,13,3.0
+Jama Masjid,26,1.19,0.0,0.0,18,3.561
+Sector 27,26,1.15,30.8,0.0,19,2.989
+"Select Citywalk Mall, Saket",25,2.2,48.0,24.0,25,3.764
+Yusuf Sarai,25,1.24,12.0,4.0,16,3.075
+Majnu ka Tila,25,1.32,0.0,0.0,4,3.1
+"Unitech Infospace, Sector 21, Gurgaon",25,1.64,32.0,12.0,22,3.218
+Model Town 2,25,1.48,32.0,8.0,25,3.256
+"MGF Metropolitan Mall, MG Road",24,2.12,41.7,29.2,24,3.242
+Sector 7,24,1.5,33.3,0.0,22,3.168
+Sector 21,24,1.25,16.7,4.2,10,3.07
+Hauz Khas Village,24,2.79,62.5,66.7,24,3.846
+Karkardooma,23,1.87,34.8,39.1,23,3.483
+Sector 39,23,1.43,8.7,0.0,5,3.08
+"Moments Mall, Kirti Nagar",23,1.7,26.1,8.7,23,3.235
+Vasant Kunj,23,2.26,91.3,21.7,22,3.686
+Sector 44,23,1.52,34.8,4.3,13,3.131
+Qutab Institutional Area,23,1.22,4.3,0.0,3,2.9
+Kailash Colony,22,1.68,18.2,18.2,13,3.5
+Lajpat Nagar 2,22,1.95,54.5,9.1,21,3.252
+DLF Phase 4,21,2.19,100.0,9.5,21,3.805
+Jasola,21,1.81,33.3,28.6,20,3.15
+"Epicuria Food Mall, Nehru Place",21,2.14,47.6,23.8,20,3.505
+Athens,20,1.6,0.0,0.0,20,4.2
+"Dilli Haat, INA",20,1.35,5.0,5.0,20,3.225
+Mehrauli,20,1.2,0.0,0.0,4,2.925
+Valdosta,20,2.25,0.0,0.0,20,3.715
+Sector 53,20,1.45,45.0,0.0,9,2.933
+Pandav Nagar,20,1.15,0.0,0.0,2,2.9
+Dubuque,20,1.9,0.0,0.0,20,3.535
+Albany,19,1.74,0.0,0.0,19,3.563
+Ardee City,19,1.47,15.8,0.0,3,3.0
+Columbus,19,2.11,0.0,0.0,19,4.011
+Lodhi Road,19,1.68,5.3,15.8,14,3.286
+Suraj Kund,19,1.47,5.3,0.0,10,2.93
+"Supertech Shopprix Mall, Sector 61",19,2.11,73.7,26.3,17,2.812
+Boise,18,2.0,0.0,0.0,18,4.267
+Savannah,18,2.39,0.0,0.0,18,4.189
+Sector 22,18,1.17,16.7,0.0,4,2.875
+Sector 93,18,1.44,27.8,5.6,12,3.125
+Sioux City,18,1.72,0.0,0.0,18,3.783
+"Community Centre, New Friends Colony",18,1.72,27.8,16.7,17,3.1
+"Sushant Shopping Arcade, Sushant Lok, Gurgaon",18,1.72,61.1,0.0,18,3.194
+"Vyapar Kendra, Sushant Lok",17,1.29,52.9,0.0,16,3.138
+"Shipra Mall, Indirapuram",17,2.06,41.2,17.6,17,3.029
+"Supermart 1, DLF Phase 4",17,1.88,100.0,29.4,17,3.753
+"DLF Galleria, DLF Phase 4",17,1.88,70.6,23.5,17,3.582
+Prashant Vihar,17,1.35,0.0,5.9,9,3.067
+"Spice World Mall, Sector 25",16,1.94,12.5,6.2,10,3.05
+Pocatello,16,1.88,0.0,0.0,15,3.687
+Barakhamba Road,16,1.44,37.5,6.2,12,3.208
+"Basant Lok Market, Vasant Vihar",15,2.2,60.0,33.3,15,3.22
+Sector 10,15,1.4,13.3,6.7,8,3.088
+Sector 34,15,1.53,26.7,6.7,10,2.96
+SDA,15,1.67,26.7,0.0,13,3.223
+Davenport,15,2.0,0.0,0.0,13,4.092
+"DLF Mega Mall, DLF Phase 1",15,1.93,40.0,6.7,14,3.007
+Te Aro,15,3.13,0.0,0.0,15,4.3
+"DLF South Point Mall, Golf Course Road",15,2.53,46.7,66.7,15,3.707
+Augusta,15,2.27,0.0,0.0,15,4.14
+Mayapuri Phase 2,15,1.13,13.3,0.0,12,3.125
+Lawrence Road,15,1.27,6.7,0.0,9,3.311
+Ashok Vihar Phase 2,14,2.07,57.1,35.7,14,3.379
+Zakir Nagar,14,1.21,0.0,0.0,0,
+"Worldmark 1, Aerocity",14,1.86,14.3,0.0,5,3.22
+Sector 43,14,1.43,14.3,0.0,7,3.157
+"Gardens Galleria, Sector 38 Noida",14,2.07,28.6,28.6,7,3.771
+Adchini,13,2.0,61.5,38.5,13,3.292
+"Living Style Mall, Jasola",13,1.77,23.1,15.4,13,2.985
+Sarojini Nagar,13,1.15,23.1,0.0,6,3.317
+"Jaipuria Plaza, Sector 26, Noida",13,1.54,61.5,7.7,12,3.217
+Cedar Falls,13,1.77,0.0,0.0,13,3.646
+"DLF Promenade Mall, Vasant Kunj",13,1.62,38.5,0.0,13,3.762
+Sector 58,13,1.31,15.4,0.0,5,3.0
+Sector 38,13,1.54,23.1,7.7,8,3.212
+South Extension 1,13,1.62,23.1,7.7,9,3.133
+"Qutab Plaza, DLF Phase 1",13,1.54,38.5,7.7,13,3.108
+PVR Anupam Complex,13,2.08,53.8,30.8,13,3.431
+Sector 11,12,1.58,75.0,16.7,9,3.056
+"Crown Interiorz Mall, Sector 35, Faridabad",12,2.08,50.0,0.0,9,3.422
+Gomti Nagar,12,2.5,0.0,0.0,12,4.117
+Chawri Bazar,12,1.0,0.0,0.0,12,3.8
+Sector 23,12,1.83,66.7,16.7,8,3.262
+"DLF Place Mall, Saket",12,2.08,41.7,16.7,12,3.7
+Sector 63,12,1.25,16.7,8.3,2,2.6
+"Ambience Mall, Vasant Kunj",12,2.42,50.0,33.3,12,3.425
+Pensacola,12,2.25,0.0,0.0,12,4.2
+Ashok Vihar Phase 3,11,1.64,18.2,0.0,11,3.391
+Sector 86,11,1.73,45.5,0.0,11,3.173
+Sector 28,11,1.36,27.3,0.0,9,3.111
+"Central Plaza Mall, Golf Course Road",10,2.0,90.0,30.0,10,3.5
+Model Town 3,10,1.4,10.0,20.0,9,3.344
+Sector 48,10,1.5,20.0,0.0,8,2.862
+JNU,10,1.2,10.0,0.0,8,3.138
+DLF Phase 2,10,1.3,10.0,0.0,1,3.8
+Nizamuddin,10,1.3,10.0,10.0,8,3.2
+Macon,10,2.3,0.0,0.0,10,4.31
+Pandara Road Market,10,2.4,50.0,50.0,10,3.86
+Lado Sarai,9,1.67,11.1,22.2,2,3.3
+Warner Robins,9,1.78,0.0,0.0,9,3.922
+"The Imperial, Janpath",9,3.78,0.0,88.9,9,3.6
+Patia,9,1.44,0.0,0.0,9,3.889
+Race Course,9,2.44,22.2,0.0,9,3.911
+Iowa City,9,2.11,0.0,0.0,9,4.189
+Sector 2,9,1.67,33.3,11.1,3,3.0
+"Vasant Square Mall, Vasant Kunj",9,2.0,77.8,11.1,9,3.322
+Badarpur Border,9,1.11,0.0,0.0,6,2.867
+"Palate of Delhi, Chanakyapuri",9,1.67,11.1,0.0,2,3.2
+Old Town,9,2.56,0.0,11.1,9,3.933
+Sector 35,9,1.67,33.3,0.0,5,3.96
+Bhikaji Cama Place,9,1.67,33.3,11.1,9,2.756
+"Ansal Plaza Mall, Khel Gaon Marg",8,2.88,37.5,37.5,8,3.75
+Narela,8,1.25,0.0,0.0,0,
+"One Horizon Center, Golf Course Road",8,2.5,50.0,25.0,8,3.562
+Vadiwadi,8,2.38,0.0,0.0,8,4.075
+Patparganj,8,1.5,37.5,12.5,8,3.188
+Okhla Phase 1,8,1.12,0.0,0.0,1,3.3
+Sector 125,8,1.25,37.5,0.0,5,3.48
+"Cross Point Mall, DLF Phase 4",8,2.88,50.0,75.0,8,3.912
+Rajendra Place,8,2.12,25.0,0.0,4,3.575
+South City 2,8,1.5,12.5,0.0,3,2.9
+College Road,8,2.62,0.0,0.0,8,3.45
+Town Hall,8,2.0,0.0,0.0,8,3.85
+"Ganga Shopping Complex, Sector 29",8,2.0,62.5,12.5,7,3.214
+Tajganj,8,2.38,0.0,0.0,8,4.05
+"The Lalit New Delhi, Barakhamba Road",8,3.62,0.0,62.5,8,3.538
+"The India Mall, New Friends Colony",8,1.75,37.5,37.5,7,2.971
+Dalton,8,1.5,0.0,0.0,8,4.037
+Cedar Rapids,8,2.0,0.0,0.0,8,4.125
+Alkapuri,8,2.75,0.0,0.0,8,4.1
+White Town,8,3.0,0.0,0.0,8,3.625
+Sector 8,7,1.29,28.6,0.0,5,3.54
+Sector 71,7,1.29,0.0,0.0,2,3.0
+"DT City Centre Mall, MG Road",7,2.29,71.4,28.6,7,3.043
+"DLF South Square, Sarojini Nagar",7,1.71,42.9,14.3,6,2.983
+"MSX Mall, Greater Noida",7,1.29,71.4,0.0,6,3.033
+Sector 59,7,1.29,14.3,0.0,4,2.85
+Chander Nagar,7,1.29,0.0,0.0,7,3.086
+"The Taj Mahal Hotel, Mansingh Road",7,4.0,0.0,57.1,7,3.786
+CIDCO,7,2.29,0.0,0.0,7,3.329
+"The Claridges, Aurangzeb Road",7,3.86,0.0,57.1,7,3.714
+"Global Foyer Mall, Golf Course Road",7,2.71,28.6,42.9,7,3.643
+Waterloo,7,1.71,0.0,0.0,7,3.657
+Waikiki,7,2.43,0.0,0.0,7,4.314
+"Vyapar Kendra, Palam Vihar",7,1.14,28.6,0.0,6,2.833
+"Kollupitiya, Colombo 03",7,2.86,0.0,0.0,7,3.914
+"Star City Mall, Mayur Vihar Phase 1",7,2.14,28.6,57.1,7,2.986
+"Sangam Courtyard, RK Puram",7,3.29,0.0,57.1,7,3.871
+Balmatta,7,2.29,0.0,0.0,7,3.714
+"Huda City Centre Metro Station, Sector 29, Gurgaon",7,1.86,85.7,0.0,7,3.557
+Jubilee Hills,7,3.0,14.3,57.1,7,4.386
+Sunder Nagar,7,2.86,28.6,42.9,6,3.7
+Downtown,6,2.33,0.0,0.0,6,4.2
+Lalpur,6,1.67,0.0,0.0,6,3.45
+"Shopping Mall, DLF Phase 1",6,1.33,16.7,0.0,6,3.367
+"Le Meridien, Janpath",6,4.0,0.0,66.7,6,3.667
+C Scheme,6,2.67,66.7,0.0,6,4.233
+"MGF Metropolis Mall, MG Road",6,1.67,16.7,0.0,6,3.2
+Sector 9,6,1.67,0.0,0.0,2,3.65
+"MGM Club, Daryaganj",6,3.5,0.0,83.3,1,3.2
+"ITC Maurya, Chanakyapuri",6,3.67,0.0,0.0,6,3.733
+India Gate,6,1.17,0.0,0.0,3,3.367
+Wazirpur,6,1.0,0.0,0.0,4,3.05
+"Radisson Blu Plaza Delhi, Mahipalpur",6,3.67,0.0,66.7,6,3.95
+Charmwood Village,6,1.0,0.0,0.0,3,2.933
+Asa Sul,6,2.83,0.0,0.0,5,3.56
+"Hyatt Regency, Bhikaji Cama Place",6,3.83,0.0,83.3,6,3.8
+Sector 19,6,1.5,33.3,0.0,4,3.175
+Sector 25,6,1.5,33.3,0.0,4,3.025
+"Hotel The Royal Plaza, Janpath",6,4.0,0.0,83.3,6,3.417
+Indiranagar,6,3.0,50.0,33.3,6,4.317
+Gainesville,6,1.67,0.0,0.0,6,4.333
+Sector 47,6,1.33,0.0,0.0,2,3.2
+Winter Park,6,2.5,0.0,0.0,6,4.283
+Sector 65,6,1.33,33.3,0.0,2,3.0
+"District Centre, Janakpuri",6,2.0,50.0,50.0,6,2.95
+Okhla Phase 2,6,1.67,16.7,0.0,4,3.175
+"The Ashok, Chanakyapuri",6,3.5,0.0,66.7,6,3.533
+Sector 61,5,1.2,20.0,0.0,2,3.25
+DLF Cyber City,5,2.4,40.0,40.0,5,3.46
+"DLF City Centre Mall, Shalimar Bagh",5,1.4,0.0,0.0,4,3.225
+Bajaj Nagar,5,1.6,40.0,0.0,5,3.86
+"Cross River Mall, Karkardooma",5,2.0,80.0,40.0,5,3.32
+"Tulip Mall, Sector 48, Noida",5,1.6,20.0,0.0,1,2.6
+Greater Kailash (GK) 3,5,2.0,40.0,40.0,5,3.42
+Lahaina,5,2.0,0.0,0.0,5,4.36
+"The Leela Palace, Chanakyapuri",5,4.0,0.0,60.0,5,3.78
+"Spark Mall, Kamla Nagar",5,1.6,60.0,0.0,5,3.32
+Peelamedu,5,2.2,60.0,0.0,5,3.92
+Hyde Park,5,3.0,0.0,0.0,5,4.26
+Bodakdev,5,2.4,80.0,0.0,5,4.34
+Pensacola Beach,5,2.8,0.0,0.0,5,4.06
+"D Mall, Netaji Subhash Place",5,2.2,40.0,40.0,5,3.48
+Uzan Bazaar,5,2.0,0.0,0.0,5,4.02
+Sector 3,5,1.2,20.0,0.0,3,3.233
+Sector 30,5,2.0,60.0,40.0,4,3.8
+Sector 49,5,1.2,40.0,0.0,3,3.233
+Maharana Pratap Nagar,5,2.0,0.0,0.0,5,3.84
+"Eros Hotel, Nehru Place",5,3.4,0.0,60.0,5,3.72
+"Elante Mall, Chandigarh Industrial Area",5,3.0,20.0,0.0,5,4.12
+"Shangri La's - Eros hotel, Janpath",5,4.0,0.0,100.0,5,3.88
+"DT Mega Mall, DLF Phase 1",5,2.2,100.0,20.0,5,3.36
+Arera Colony,5,1.6,0.0,0.0,5,3.94
+"Ansal Plaza Mall, Greater Noida",5,1.8,20.0,20.0,4,3.15
+Moti Bagh,5,1.6,60.0,20.0,5,3.18
+"JMD Kohinoor Mall, Greater Kailash",5,1.6,80.0,40.0,5,3.38
+"Unitech Cyber Park, Sector 39, Gurgaon",5,1.6,60.0,0.0,3,3.433
+Rajpur,5,3.4,0.0,0.0,5,4.18
+"MGF Metropolitan Mall, Saket",5,3.4,60.0,40.0,5,3.64
+"Jaypee Vasant Continental, Vasant Vihar",5,3.6,0.0,80.0,5,3.4
+"Unity One Mall, Janakpuri",5,1.4,40.0,0.0,5,3.26
+Ranjit Avenue,5,2.0,0.0,0.0,5,3.56
+Indirapuram,5,1.2,40.0,0.0,4,3.325
+Sector 33,5,1.0,0.0,0.0,3,3.2
+Sector 26,5,2.0,40.0,0.0,4,3.85
+Bettendorf,5,2.0,0.0,0.0,5,4.22
+"Aggarwal City Plaza, Rohini",5,1.8,60.0,20.0,5,3.04
+Dahlonega,5,1.8,0.0,0.0,5,4.02
+Sector 52,5,1.2,0.0,0.0,2,3.05
+"Main Market, Sarabha Nagar",5,2.6,0.0,0.0,5,4.08
+Sector 46,4,1.5,25.0,0.0,3,3.067
+"The Taj Palace Hotel, Chanakyapuri",4,3.75,0.0,75.0,4,3.8
+"The Suryaa New Delhi, New Friends Colony",4,3.5,0.0,50.0,4,3.425
+Golambar,4,2.0,0.0,0.0,4,3.425
+Fraser Road Area,4,2.75,0.0,0.0,4,3.475
+Sector 5,4,1.0,25.0,0.0,3,3.367
+New Town,4,3.25,0.0,25.0,4,4.025
+"MGF Mega City Mall, MG Road",4,3.0,0.0,50.0,4,3.65
+NIT,4,1.5,0.0,0.0,0,
+DLF Phase 5,4,1.25,100.0,0.0,4,3.675
+West Patel Nagar,4,1.25,75.0,0.0,4,3.675
+"Centre Stage Mall, Sector 18",4,3.25,25.0,75.0,4,3.1
+Zoo Tiniali,4,2.25,0.0,0.0,4,4.225
+Vesu,4,2.75,0.0,0.0,4,3.6
+"Aditya Mega Mall, Karkardooma",4,2.25,50.0,50.0,4,3.275
+Sikandarpur,4,1.0,25.0,0.0,0,
+Koregaon Park,4,2.5,50.0,50.0,4,4.25
+Nirala Bazar,4,2.0,0.0,0.0,4,3.425
+Evans,4,2.0,0.0,0.0,4,4.075
+Northern Quarter,4,2.75,0.0,0.0,4,4.275
+Leith,4,3.25,0.0,0.0,4,4.55
+Downtown St Petersburg,4,2.0,0.0,0.0,4,4.225
+Delhi Cantt.,4,1.25,0.0,0.0,0,
+The Leela Ambience Convention Hotel,4,4.0,0.0,100.0,4,3.775
+Chandrasekharpur,4,2.25,0.0,0.0,4,4.25
+ITO,4,1.25,0.0,0.0,4,3.25
+"Jaypee Greens Golf & Spa Resort, Surajpur",4,3.25,0.0,50.0,4,3.25
+Piplod,4,3.0,0.0,0.0,4,4.05
+Helen,4,1.75,0.0,0.0,4,3.475
+I-Drive/Universal,4,3.5,0.0,0.0,4,4.475
+Kihei,4,2.5,0.0,0.0,4,4.35
+Satpur,4,2.5,0.0,0.0,4,3.425
+Panaji,4,3.5,0.0,0.0,4,4.475
+Brahmaputra Shopping Complex,4,1.0,50.0,0.0,4,3.525
+Aerocity,4,2.0,0.0,25.0,2,3.2
+Mandi House,4,1.25,0.0,0.0,2,3.25
+Karak�_y,4,2.5,0.0,0.0,4,4.4
+Christian Basti,4,3.25,0.0,0.0,4,4.275
+Mall Road,4,2.0,0.0,0.0,4,3.925
+INA,4,1.5,25.0,0.0,3,3.2
+"Ansal Plaza Mall, Palam Vihar",4,1.0,0.0,0.0,3,3.0
+Asa Norte,4,2.0,0.0,0.0,4,3.575
+Ashok Nagar,4,2.5,25.0,25.0,4,3.85
+"Crescent Square Mall, Rohini",4,2.25,75.0,25.0,4,3.15
+"Crown Plaza Mall, Sector 15, Faridabad",4,1.75,50.0,25.0,4,2.925
+Park Street Area,4,2.75,75.0,0.0,4,4.225
+"Park Plaza, Sushant Lok",4,3.75,0.0,75.0,4,3.5
+Panchsheel Park,4,1.75,50.0,0.0,4,3.525
+Ballygunge,4,3.0,25.0,50.0,4,4.325
+"Cinnamon Gardens, Colombo 07",4,3.0,0.0,0.0,4,3.825
+"Leisure Inn, Sector 14, Gurgaon",3,3.0,0.0,100.0,3,3.0
+"DB City, Maharana Pratap Nagar",3,2.67,0.0,0.0,3,4.033
+"Sheraton New Delhi Hotel, Saket",3,4.0,0.0,100.0,3,4.067
+Athwa,3,2.33,0.0,0.0,3,4.033
+Lanka,3,2.67,0.0,0.0,3,3.4
+Gokulam,3,2.0,0.0,0.0,3,3.633
+"Fun City Mall, Prashant Vihar",3,1.33,33.3,0.0,0,
+Velachery,3,2.67,0.0,33.3,3,4.5
+Agra Cantt,3,2.33,0.0,0.0,3,3.667
+Adajan Gam,3,2.67,0.0,0.0,3,3.933
+"Aggarwal City Mall, Pitampura",3,2.33,66.7,66.7,3,3.033
+Malad West,3,2.33,33.3,33.3,3,4.333
+White Avenue,3,2.0,0.0,0.0,3,3.8
+Dashaswmedh Road,3,1.67,0.0,0.0,3,3.667
+�guas Claras,3,3.67,0.0,0.0,3,3.667
+"Marina Centre, Downtown Core",3,3.67,0.0,0.0,3,3.567
+"Le Meridien Gurgaon, MG Road",3,3.67,0.0,100.0,3,3.7
+CBD,3,2.67,0.0,0.0,3,4.1
+Omaxe Gurgaon Mall,3,1.67,33.3,0.0,3,3.367
+Lalbagh,3,2.33,0.0,0.0,3,3.967
+Flowery Branch,3,2.0,0.0,0.0,3,4.067
+Fort Oglethorpe,3,1.67,0.0,0.0,3,4.367
+Sector 42,3,1.33,0.0,0.0,0,
+Lodipur,3,2.67,0.0,0.0,3,3.4
+Essex Farms,3,2.33,0.0,33.3,3,3.5
+"The Bristol Hotel, DLF Phase 1",3,4.0,0.0,100.0,3,3.167
+New Palasia,3,2.67,0.0,0.0,3,4.033
+Lower Parel,3,2.67,66.7,0.0,3,4.133
+Najda,3,2.67,100.0,33.3,3,4.1
+Calhoun,3,1.67,0.0,0.0,3,4.167
+Chamrajpura,3,2.33,0.0,0.0,3,3.667
+"Metro Walk Mall, Rohini",3,2.67,33.3,33.3,3,3.133
+"Maidens Hotel, Civil Lines",3,4.0,0.0,100.0,3,3.133
+"Taj Vivanta, Khan Market",3,4.0,0.0,66.7,3,3.633
+Dharampeth,3,2.0,66.7,0.0,3,3.933
+Sector 57,3,1.33,66.7,0.0,2,3.0
+"The Dubai Mall,Downtown Dubai",3,3.0,0.0,0.0,3,4.067
+Sector 60,3,1.33,33.3,0.0,0,
+Seminole Heights,3,2.33,0.0,0.0,3,4.433
+"The Uppal, Aerocity",3,3.33,0.0,66.7,3,3.067
+"The Park, Connaught Place",3,4.0,0.0,100.0,3,3.467
+"Hong Kong Bazaar Mall, Sector 57, Gurgaon",3,1.67,66.7,0.0,3,3.0
+Kapitolyo,3,3.0,0.0,66.7,3,4.633
+Hazratganj,3,2.33,0.0,0.0,3,4.167
+"Parsavnath City Mall, Sector 12, Faridabad",3,1.67,0.0,0.0,2,3.0
+Baga,3,4.0,0.0,0.0,3,4.1
+Asaf Ali Road,3,1.33,0.0,0.0,2,3.05
+Sri Krishnapuri,3,2.0,0.0,0.0,3,3.333
+City Light,3,2.33,0.0,0.0,3,4.133
+"City Square Mall, Rajouri Garden",3,3.33,33.3,100.0,3,3.167
+Koramangala 5th Block,3,2.33,33.3,33.3,3,4.5
+Bhelupur,3,2.33,0.0,0.0,3,3.5
+"Harsha Mall, Greater Noida",3,1.67,66.7,0.0,3,2.9
+Hindpiri,3,1.33,0.0,0.0,3,3.567
+Spinningfields,3,2.67,0.0,0.0,3,4.333
+Gazi Osman Pa��a,3,3.67,0.0,0.0,3,4.467
+Swaroop Nagar,3,2.33,0.0,0.0,3,3.7
+"TDI Mall, Rajouri Garden",3,2.33,66.7,33.3,3,3.5
+TT Nagar,3,2.33,0.0,0.0,3,4.0
+"Park Plaza Hotel, Sector 55, Noida",3,3.33,0.0,66.7,3,3.567
+Panampilly Nagar,3,2.0,0.0,0.0,3,4.033
+"Bullring Shopping Centre, Southside",3,2.33,0.0,33.3,3,3.833
+Britomart,3,2.33,0.0,0.0,3,4.567
+"The Westin Gurgaon, Sector 29",3,4.0,0.0,100.0,3,3.867
+"The Village Restaurant Complex, Khel Gaon Marg",3,3.33,33.3,100.0,3,3.833
+Brooklyn,3,4.0,0.0,0.0,3,4.4
+Gurdev Nagar,3,2.67,0.0,0.0,3,3.9
+Hathibarkala Salwala,3,3.33,0.0,0.0,3,4.0
+Sector 20,3,1.33,33.3,0.0,2,2.8
+Green Point,3,3.33,0.0,0.0,3,3.733
+Parkhurst,3,4.0,0.0,0.0,3,4.067
+Jayalakhsmipuram,3,2.67,0.0,0.0,3,3.833
+University City,3,3.33,0.0,0.0,3,4.167
+"Roseate House, Aerocity",3,3.67,0.0,66.7,2,3.25
+Sitabuldi,3,3.0,33.3,0.0,3,3.7
+"Hotel Saffron Kiran, Faridabad",3,3.0,0.0,66.7,0,
+"SM Megamall, Ortigas, Mandaluyong City",3,3.67,0.0,33.3,3,4.7
+"Hotel Golf View, Sector 37, Noida",3,3.33,0.0,100.0,1,3.0
+Karampura,3,1.33,33.3,0.0,3,3.533
+Kalyani Nagar,3,3.0,0.0,66.7,3,4.2
+Kakkanad,3,2.0,33.3,0.0,3,3.8
+Kadri,3,2.67,0.0,0.0,3,3.7
+Kacheripady,3,2.0,33.3,0.0,3,4.067
+Jardim Paulista,3,4.0,0.0,0.0,3,3.733
+"Pride Plaza Hotel, Aerocity",3,3.33,0.0,33.3,1,3.1
+Kanka,3,1.67,0.0,0.0,3,3.267
+Ringgold,3,1.0,0.0,0.0,3,4.2
+Uday Park,3,2.0,66.7,0.0,3,3.733
+Copacabana,3,3.33,0.0,0.0,3,4.467
+"Bellagio, Ashok Vihar Phase 2",3,3.0,100.0,100.0,3,3.3
+"Two Horizon Center, Golf Course Road",3,3.0,33.3,66.7,3,3.667
+INA Colony,3,1.67,0.0,0.0,3,3.5
+Ipanema,3,3.67,0.0,0.0,3,4.7
+Jakhan,3,3.0,0.0,0.0,3,4.4
+"Raheja Mall, Sohna Road",3,2.0,100.0,0.0,3,2.833
+Itaim Bibi,3,3.0,0.0,0.0,2,4.25
+Abu Shagara,3,3.33,100.0,0.0,3,3.933
+Mt Eden,3,3.0,0.0,0.0,3,4.167
+Anjuna,3,3.67,0.0,0.0,3,4.567
+Al Majaz,3,3.33,66.7,0.0,3,4.033
+Anand Wali Goan,3,3.0,0.0,0.0,3,3.667
+Waterkloof,3,3.0,0.0,0.0,3,4.167
+Wellington Central,3,4.0,0.0,0.0,3,4.033
+Al Nahda,2,2.5,0.0,0.0,2,3.3
+Al Mareija,2,3.0,100.0,0.0,2,4.15
+Al Karama,2,2.0,100.0,100.0,2,4.2
+Marathahalli,2,3.0,0.0,50.0,2,4.5
+"Vivanta by Taj, Sector 44, Gurgaon",2,4.0,0.0,100.0,2,3.9
+Anand Lok,2,2.0,50.0,50.0,2,3.8
+Ames,2,2.0,0.0,0.0,2,4.7
+"Ambience Mall, Gurgaon",2,3.5,100.0,100.0,2,4.15
+"Acropolis Mall, Kasba ",2,3.0,100.0,0.0,2,4.4
+"Suncity Business Tower, Golf Course Road",2,2.5,100.0,50.0,2,3.95
+Anna Nagar East,2,2.0,100.0,100.0,2,4.1
+"Anil Plaza, Christian Basti",2,3.0,0.0,0.0,2,4.25
+Moseley,2,2.5,0.0,0.0,1,4.0
+"Mosaic Hotels, Sector 18, Noida ",2,3.5,0.0,100.0,2,3.25
+Coralville,2,2.0,0.0,0.0,2,3.95
+Consola�_��o,2,3.5,0.0,0.0,2,3.6
+Siripuram,2,2.0,0.0,0.0,2,4.0
+Umm Ghuwailina,2,4.0,0.0,0.0,2,4.2
+Ulubari,2,3.5,0.0,0.0,2,4.25
+Tybee Island,2,2.0,0.0,0.0,2,3.85
+"Best Western Skycity Hotel, Sector 15, Gurgaon",2,3.5,0.0,100.0,2,2.85
+"Bela Vista, Centro",2,4.0,0.0,0.0,2,4.45
+Basant Nagar,2,1.5,0.0,0.0,2,3.65
+"Radisson Hotel, Nadesar",2,3.5,0.0,0.0,2,3.3
+"Radisson Blu, Tajganj",2,2.5,0.0,0.0,2,3.85
+"Radisson Blu, Paschim Vihar",2,4.0,0.0,50.0,2,3.2
+RS Puram,2,2.5,0.0,0.0,2,4.25
+"JMD Regent Arcade Mall, MG Road",2,3.0,0.0,100.0,2,3.2
+"Jaypee Siddharth, Rajendra Place",2,4.0,0.0,100.0,2,3.45
+"Jaypee Greens, Greater Noida, Noida",2,3.5,0.0,100.0,1,3.3
+"ITC Mughal, Tajganj",2,4.0,0.0,0.0,2,4.15
+"BMC Bhawani Mall, Sahid Nagar",2,2.0,0.0,0.0,2,4.0
+"Upper St Martin's Lane, Covent Garden",2,2.5,0.0,0.0,2,4.5
+Chukkuwala,2,3.0,0.0,0.0,2,3.7
+Cheetham Hill,2,2.0,0.0,0.0,2,3.3
+South City 1,2,2.0,0.0,50.0,0,
+"Country Inn & Suites by Carlson, Sector 12",2,3.0,0.0,100.0,2,3.25
+Hyatt Place Gurgaon,2,3.5,0.0,100.0,1,3.8
+"Hotel Regent Grand, Karol Bagh",2,2.0,0.0,50.0,1,3.0
+"SM by the Bay, Mall of Asia Complex, Pasay City",2,4.0,0.0,100.0,2,4.1
+"SM Aura Premier, Bonifacio Global City, Taguig City",2,4.0,0.0,100.0,2,4.6
+Rusholme,2,2.0,0.0,0.0,2,4.1
+Rep�_blica,2,4.0,0.0,0.0,2,4.35
+"Premier Inn, Shalimar Bagh",2,4.0,0.0,100.0,2,3.05
+Pragati Maidan,2,2.0,0.0,0.0,2,3.9
+Powai,2,3.0,0.0,50.0,2,4.35
+Kaloor,2,2.0,50.0,0.0,2,4.2
+"Pineslopes Shopping Centre, Fourways",2,4.0,0.0,0.0,2,4.35
+Karanpur,2,3.0,0.0,0.0,2,3.9
+"Hotel Haute.Monde, Sector 15",2,3.0,0.0,100.0,2,2.8
+"Hotel Grenville, MG Road",2,2.5,0.0,50.0,1,2.8
+"Hotel Classic Diplomat, Mahipalpur",2,2.5,0.0,100.0,0,
+"Hotel Clark Inn, Sector 15",2,3.0,0.0,100.0,1,2.8
+"Hotel City Park, Pitampura",2,4.0,0.0,100.0,2,3.35
+"Hotel Broadway, Daryaganj",2,3.5,0.0,50.0,2,3.65
+Saibaba Colony,2,2.0,50.0,0.0,2,4.55
+Sahid Nagar,2,2.0,0.0,0.0,2,4.0
+"Sahara Mall, MG Road",2,2.5,0.0,0.0,2,3.0
+Sadar Bazar,2,1.0,0.0,0.0,2,3.15
+Kapashera,2,2.0,50.0,0.0,2,3.2
+Perdido Key,2,2.0,0.0,0.0,2,4.55
+Assi Ghat,2,2.5,0.0,0.0,2,3.55
+Baner,2,3.5,50.0,50.0,2,3.95
+"Bambalapitiya, Colombo 04",2,2.5,0.0,0.0,2,2.9
+Balgat,2,3.0,0.0,0.0,2,4.4
+"Bon Vivant, College Road",2,2.5,0.0,0.0,2,3.55
+Bhawar Kuan,2,3.0,0.0,0.0,2,3.9
+Sector 1,2,1.0,0.0,0.0,0,
+Sea Point,2,2.5,0.0,0.0,2,4.6
+Sarjapur Road,2,3.0,50.0,50.0,2,4.2
+"Holiday Inn, Mayur Vihar",2,3.5,50.0,100.0,2,3.55
+"Holiday Inn Jaipur City Centre, Bais Godam",2,4.0,0.0,0.0,2,4.4
+Hitech City,2,2.5,100.0,50.0,2,4.3
+Hepburn Springs,2,1.5,0.0,0.0,2,3.8
+"Havelock Town, Colombo 05",2,2.5,0.0,0.0,2,4.15
+Kirlampudi Layout,2,3.5,0.0,0.0,2,4.35
+"Kingdom of Dreams, Sector 29",2,2.5,0.0,0.0,2,3.7
+"Southern Park Mall, Saket",2,3.5,0.0,100.0,2,3.45
+Clive,2,2.0,0.0,0.0,2,4.05
+City Centre,2,3.0,0.0,0.0,2,4.4
+"Grand Indonesia Mall, Thamrin",2,3.0,0.0,0.0,2,4.35
+Harmu,2,2.0,0.0,0.0,2,3.45
+Gurukul,2,2.0,100.0,0.0,2,4.05
+Banjara Hills,2,3.0,50.0,50.0,2,4.8
+"Trident, Udyog Vihar",2,4.0,0.0,0.0,2,3.4
+"The Westin Sohna Resort & Spa, Sohna Road",2,4.0,0.0,50.0,2,3.55
+"Crowne Plaza, Sector 29",2,4.0,0.0,100.0,2,3.8
+"Crowne Plaza, Mayur Vihar Phase 1",2,4.0,0.0,100.0,2,3.35
+"Crowne Plaza Hotel, Rohini",2,3.5,0.0,100.0,2,3.6
+Bryanston,2,3.5,0.0,0.0,2,4.4
+Borivali West,2,2.5,50.0,100.0,2,4.05
+"The Lodhi, Lodhi Road",2,2.5,0.0,50.0,2,3.35
+T. Nagar,2,3.5,50.0,50.0,2,4.45
+Surya Nagar,2,1.5,50.0,0.0,2,3.25
+Khajpura,2,2.5,0.0,0.0,2,3.5
+K�_�_�_k Esat,2,2.0,0.0,0.0,2,4.5
+"Ginger Hotel, Vivek Vihar",2,2.5,0.0,50.0,1,4.0
+"The Promenade, White Town",2,4.0,0.0,0.0,2,3.8
+"The Midland, Deansgate",2,3.5,0.0,50.0,2,4.25
+Sigra,2,2.0,0.0,0.0,2,3.35
+"Shopprix Mall, Sector 61, Noida",2,1.5,50.0,0.0,1,3.1
+K۱z۱lay,2,3.0,0.0,0.0,2,4.0
+Kuru�_e��me,2,4.0,0.0,0.0,2,3.85
+Vastrapur,2,2.5,50.0,0.0,2,3.95
+Vaishali Nagar,2,3.0,50.0,0.0,2,3.25
+V & A Waterfront,2,4.0,0.0,0.0,2,3.95
+Usmanpura,2,2.0,0.0,0.0,2,3.3
+Auroville,2,2.5,0.0,0.0,2,3.8
+Oxford Road,2,2.0,0.0,0.0,2,3.5
+Lawsons Bay,2,2.0,0.0,0.0,2,3.7
+"Lavender, Kallang",2,3.5,0.0,0.0,2,3.45
+Lava Hot Springs,2,1.0,0.0,0.0,2,3.6
+Feroze Shah Road,2,1.0,0.0,0.0,1,4.2
+Federal Street,2,3.5,0.0,0.0,2,4.7
+Sector 40,2,1.0,0.0,0.0,1,3.4
+Sector 4,2,1.5,50.0,0.0,1,3.3
+Gardens,2,3.5,0.0,0.0,2,4.45
+Friends Colony,2,3.0,0.0,0.0,2,4.05
+Ellis Bridge,2,2.0,0.0,0.0,2,4.5
+"Eldeco Station 1 Mall, Sector 12, Faridabad",2,1.0,0.0,0.0,1,2.8
+Sector 55,2,1.0,0.0,0.0,1,2.9
+Sector 54,2,2.5,100.0,50.0,2,3.15
+"Sector 5, Salt Lake",2,3.0,0.0,50.0,2,4.25
+"Fortune Select Excalibur, Sohna Road",2,3.5,0.0,50.0,2,3.8
+"Fortune Inn Grazia, Sector 27, Noida",2,3.5,0.0,100.0,2,3.3
+Lal Kothi,2,2.0,50.0,0.0,2,4.15
+Lajpat Nagar 4,2,1.5,0.0,0.0,2,3.8
+Old Palasia,2,3.0,0.0,0.0,2,3.9
+Nungambakkam,2,3.0,50.0,100.0,2,4.4
+Leme,2,3.0,0.0,0.0,2,4.2
+Leblon,2,4.0,0.0,0.0,2,4.5
+"Ninex City Mart Mall, Sohna Road",2,2.0,50.0,50.0,2,3.35
+Candolim,2,3.0,0.0,0.0,2,4.0
+"The Club Centre, Hazelwood, Near Waterkloof",2,4.0,0.0,0.0,2,4.3
+Dwaraka Nagar,2,1.5,0.0,0.0,2,4.25
+"DoubleTree by Hilton, Sector 56",2,4.0,0.0,100.0,2,3.5
+Faerie Glen,2,4.0,0.0,0.0,2,4.05
+"LuLu Mall, Edappally",2,2.0,50.0,0.0,2,4.25
+"Logix Cyber Park, Sector 62, Noida",2,1.0,0.0,0.0,0,
+Navrangpura,2,2.0,100.0,0.0,2,4.2
+Nadesar,2,2.5,0.0,0.0,2,3.5
+Maharani Peta,2,2.0,0.0,0.0,2,3.65
+Madhapur,2,2.5,50.0,0.0,2,4.3
+"The Atrium, Suraj Kund",2,2.5,0.0,50.0,2,3.05
+Chandmari,2,2.0,0.0,0.0,2,4.4
+Edappally,2,1.5,50.0,0.0,2,4.1
+East Village,2,1.5,0.0,0.0,2,4.5
+"The Habitare Hotel, Sector 14",2,2.5,0.0,100.0,2,3.0
+"The Grand New Delhi, Vasant Kunj",2,4.0,0.0,100.0,2,3.45
+"DLF Star Mall, Sector 30",2,3.5,50.0,50.0,2,4.15
+Disney: Downtown Disney,2,3.5,0.0,0.0,2,4.5
+"Courtyard by Marriott, Sushant Lok",2,4.0,0.0,0.0,1,3.2
+Shanti Niketan Marg,2,1.5,0.0,0.0,2,3.1
+Senopati,2,3.0,0.0,0.0,2,4.3
+Senapati Bapat Road,2,2.5,50.0,100.0,2,4.15
+Mills 50,2,2.0,0.0,0.0,2,4.5
+"Menlyn Shopping Centre, Menlyn",2,3.5,0.0,0.0,2,3.7
+"DLF Emporio Mall, Vasant Kunj",2,3.0,0.0,50.0,2,3.65
+"DDA Market, Kalu Sarai, Hauz Khas",2,1.0,0.0,0.0,1,3.0
+Deansgate,2,3.5,0.0,0.0,2,4.2
+"Al Wahda Mall, Al Wahda",2,4.0,0.0,0.0,2,4.35
+Vikas Marg,2,1.0,0.0,0.0,1,3.4
+"Victoria Wharf, V & A Waterfront",2,3.5,0.0,0.0,2,4.25
+"World Trade Center Mall, Al Markaziya",2,4.0,0.0,50.0,2,4.45
+West Des Moines,2,2.5,0.0,0.0,2,4.1
+"West End Mall, Janak Puri",2,1.5,50.0,0.0,2,2.75
+Al Dhafrah,2,2.5,50.0,50.0,2,4.35
+Mayfair,2,4.0,0.0,100.0,2,4.6
+"ibis New Delhi, Aerocity",2,2.0,0.0,50.0,1,3.1
+Mathura Road,2,2.5,50.0,50.0,1,4.2
+Market Street,2,3.5,0.0,50.0,2,4.1
+" ILD Trade Centre Mall, Sohna Road",2,1.5,50.0,50.0,2,3.05
+"Abu Dhabi Mall, Tourist Club Area  (Al Zahiyah)",2,4.0,50.0,0.0,2,4.6
+��mitk�_y,1,3.0,0.0,0.0,1,4.2
+"ARSS Mall, Paschim Vihar",1,2.0,0.0,0.0,1,3.1
+Aaya Nagar,1,2.0,0.0,0.0,0,
+Addition Hills,1,3.0,0.0,100.0,1,4.2
+Adyar,1,2.0,100.0,100.0,1,4.2
+Aggar Nagar,1,3.0,0.0,0.0,1,3.5
+Ain Khalid,1,4.0,0.0,0.0,1,3.4
+Al Khan,1,3.0,0.0,0.0,1,4.3
+Al Hilal,1,4.0,0.0,0.0,1,4.2
+Al Ghanim,1,3.0,0.0,0.0,1,4.0
+"Al Emadi Financial Square, Al Hilal",1,4.0,0.0,0.0,1,4.6
+Al Doha Al Jadeeda,1,3.0,0.0,0.0,1,3.4
+Al Barari,1,3.0,0.0,100.0,1,3.9
+Akashwani,1,3.0,0.0,0.0,1,3.6
+Waltair Uplands,1,3.0,0.0,0.0,1,4.4
+"Walker's Court, Soho",1,3.0,0.0,0.0,1,4.6
+Wakad,1,3.0,0.0,100.0,1,4.4
+Vyttila,1,2.0,0.0,0.0,1,3.6
+Vivekanand Nagar,1,3.0,0.0,0.0,1,3.8
+Vineland Station,1,4.0,0.0,0.0,1,4.3
+"Vinayak City Centre Mall, Civil Lines",1,3.0,0.0,0.0,1,3.3
+Viman Nagar,1,3.0,0.0,100.0,1,4.1
+"Villa Shanti, White Town",1,4.0,0.0,0.0,1,3.9
+Maltepe,1,3.0,0.0,0.0,1,4.4
+Malsi,1,3.0,0.0,0.0,1,3.9
+"Mall of the Emirates, Barsha 1",1,3.0,0.0,0.0,1,4.3
+"Mall of Qatar, Al Gharafa",1,4.0,0.0,0.0,1,4.0
+"Majiwada, Thane West",1,3.0,0.0,100.0,1,3.9
+"Majaz Waterfront, Al Majaz 3",1,4.0,100.0,0.0,1,3.9
+Moema,1,4.0,0.0,0.0,1,3.9
+Model Town 1,1,1.0,100.0,0.0,1,3.8
+Moda,1,2.0,0.0,0.0,1,4.0
+Mission Bay,1,4.0,0.0,0.0,1,2.3
+Miller,1,1.0,0.0,0.0,1,3.4
+Middleton Beach,1,3.0,0.0,0.0,1,3.8
+Meridian,1,2.0,0.0,0.0,1,4.0
+"Menlyn Maine, Waterkloof Glen",1,4.0,0.0,0.0,1,3.9
+"Menlyn Boutique Hotel, Menlyn",1,4.0,0.0,0.0,1,4.4
+"Melrose Arch, Melrose ",1,4.0,0.0,0.0,1,4.1
+Madinat Zayed,1,2.0,100.0,0.0,1,3.6
+Madeira Beach/Redington Beach,1,3.0,0.0,0.0,1,4.5
+Maddilapalem,1,2.0,0.0,0.0,1,3.5
+Macunk�_y,1,2.0,0.0,0.0,1,4.3
+Macedon,1,2.0,0.0,0.0,1,3.5
+MVP Colony,1,2.0,0.0,0.0,1,4.1
+"Mushrif Mall, Al Mushrif",1,4.0,100.0,0.0,1,4.0
+Musheireb,1,3.0,0.0,0.0,1,3.8
+Mt Victoria,1,3.0,0.0,0.0,1,4.1
+Mt Albert,1,3.0,0.0,0.0,1,4.4
+Montville,1,3.0,0.0,0.0,1,2.4
+Monroe,1,2.0,0.0,0.0,1,3.6
+Mondha,1,1.0,0.0,0.0,1,3.5
+Mohan Nagar,1,3.0,100.0,0.0,1,4.4
+Mankhool,1,3.0,0.0,100.0,1,4.4
+"Mani Square Mall, Kankurgachi",1,3.0,0.0,100.0,1,3.9
+"Neil Road, Outram",1,4.0,0.0,0.0,1,3.1
+"M Cube Mall, Vadiwadi",1,3.0,0.0,0.0,1,3.8
+Lynnwood,1,4.0,0.0,0.0,1,4.3
+Lyall Bay,1,3.0,0.0,0.0,1,4.3
+Lorne Street,1,4.0,0.0,0.0,1,4.2
+Lorn,1,2.0,0.0,0.0,1,3.6
+"Long Acre, Covent Garden",1,2.0,0.0,0.0,1,3.8
+Navarre,1,2.0,0.0,0.0,1,4.2
+"Nassima Royal Hotel, Trade Centre Area",1,4.0,0.0,100.0,1,4.9
+Nanpura,1,2.0,0.0,0.0,1,3.9
+Nampa,1,3.0,0.0,0.0,1,4.4
+Mylapore,1,3.0,100.0,100.0,1,4.0
+Muwailih Commercial,1,3.0,0.0,0.0,1,4.8
+Mussafah Sanaiya,1,2.0,100.0,0.0,1,4.0
+Madureira,1,3.0,0.0,0.0,0,
+"Madinat Zayed Shopping Centre, Madinat Zayed ",1,3.0,100.0,0.0,1,4.5
+Little Baguio,1,3.0,0.0,0.0,1,4.3
+"Linking Road, Bandra West",1,3.0,0.0,100.0,1,3.8
+Linden,1,3.0,0.0,0.0,1,4.3
+"Lexington Street, Soho",1,2.0,0.0,0.0,1,4.9
+Levenshulme,1,2.0,0.0,0.0,1,3.9
+"Lemon Tree Premier, Sector 29",1,4.0,0.0,100.0,1,3.2
+"Lemon Tree Premier, Aerocity",1,3.0,0.0,100.0,1,3.5
+"Le Monde, Barra da Tijuca",1,4.0,0.0,0.0,1,4.0
+"North Bridge Road, Rochor",1,4.0,0.0,0.0,1,3.2
+"Nicolway Shopping Centre, Bryanston",1,4.0,0.0,0.0,1,4.6
+Newmarket,1,4.0,0.0,0.0,1,3.5
+Newlands,1,2.0,0.0,0.0,1,4.5
+New Tampa,1,3.0,0.0,0.0,1,4.9
+New BEL Road,1,2.0,0.0,0.0,1,4.6
+Nerul,1,4.0,0.0,0.0,1,3.7
+"Nelson Mandela Square, Sandown",1,4.0,0.0,0.0,1,4.3
+"Pai Hotels, Doora",1,3.0,0.0,0.0,1,3.7
+"Pacific Mall, Jakhan",1,3.0,0.0,0.0,1,3.9
+PAU,1,3.0,0.0,0.0,1,3.5
+"One and Only Hotel, V & A Waterfront",1,4.0,0.0,100.0,1,4.0
+Le Mars,1,3.0,0.0,0.0,1,3.7
+Law College Road,1,3.0,0.0,0.0,1,4.0
+Lakeview,1,1.0,0.0,0.0,1,3.6
+Lakes Entrance,1,1.0,0.0,0.0,1,3.8
+"Omaxe Celebration Mall, Sohna Road, Gurgaon",1,2.0,100.0,0.0,1,2.2
+"Old Dutch Hospital, Fort",1,4.0,0.0,0.0,1,4.9
+Ojo Caliente,1,3.0,0.0,0.0,1,3.6
+Ohri' Hitech City,1,3.0,0.0,100.0,1,4.1
+Nyay Nagar,1,2.0,0.0,0.0,1,3.2
+"Nuvali, Don Jose, Santa Rosa",1,3.0,0.0,0.0,1,3.6
+Northeast St Petersburg,1,3.0,0.0,0.0,1,4.5
+"Little Tokyo, Legaspi Village, Makati City",1,3.0,0.0,100.0,1,4.5
+Parade,1,1.0,0.0,0.0,1,3.9
+Panchvati,1,3.0,0.0,0.0,1,3.5
+Lagoa,1,3.0,0.0,0.0,1,4.3
+Lago Sul,1,4.0,0.0,0.0,1,3.6
+LaFayette,1,1.0,0.0,0.0,1,3.7
+Kuvempunagar,1,2.0,0.0,0.0,1,3.5
+Ko��uyolu,1,3.0,0.0,0.0,1,4.2
+Kotturpuram,1,3.0,0.0,0.0,1,4.1
+"Kota Kasablanka, Tebet",1,3.0,0.0,0.0,1,4.4
+Koramangala 7th Block,1,3.0,0.0,0.0,1,4.5
+Koramangala 6th Block,1,1.0,100.0,0.0,1,4.3
+Paltan Bazaar,1,3.0,0.0,0.0,1,3.9
+Palma Ceia,1,3.0,0.0,0.0,1,4.7
+Palm Cove,1,3.0,0.0,0.0,1,4.4
+Palarivattom,1,2.0,0.0,0.0,1,4.2
+Paia,1,4.0,0.0,0.0,1,4.9
+Patliputra Colony,1,3.0,0.0,0.0,1,3.5
+Parnell,1,3.0,0.0,0.0,1,4.0
+Parktown North,1,4.0,0.0,100.0,1,4.2
+Kondapur,1,3.0,100.0,0.0,1,4.2
+Kohefiza,1,2.0,0.0,0.0,1,3.8
+Kodailbail,1,3.0,0.0,0.0,1,4.1
+"Kite Beach, Umm Suqeim",1,3.0,0.0,0.0,1,4.3
+Kingman Place Historic District,1,2.0,0.0,0.0,1,4.3
+Kilpauk,1,1.0,0.0,0.0,1,4.6
+Kidderpore,1,2.0,100.0,100.0,1,4.6
+Khandari,1,3.0,0.0,0.0,1,3.6
+"ParkShopping, Guar�� I",1,4.0,0.0,0.0,1,4.0
+"Park Plaza, Sector 21, Faridabad",1,3.0,0.0,0.0,1,3.0
+"Park Inn, Sector 15, Gurgaon",1,3.0,0.0,100.0,1,3.2
+"Park Ascent, Sector 62, Noida",1,4.0,0.0,100.0,0,
+Parijat Nagar,1,4.0,0.0,0.0,1,3.8
+Phillip Island,1,2.0,0.0,0.0,1,3.7
+Perungudi,1,2.0,100.0,0.0,1,3.8
+Kenwood,1,1.0,0.0,0.0,1,4.9
+"Kentpark AVM, ��niversiteler, �ankaya",1,3.0,0.0,0.0,1,4.2
+Kelapa Gading,1,3.0,0.0,0.0,1,4.2
+"Kay Siang Road, Tanglin",1,3.0,0.0,0.0,1,3.2
+Kavakl۱dere,1,3.0,0.0,0.0,1,4.3
+Kaushambi,1,1.0,0.0,0.0,0,
+Kashmiri Gate,1,2.0,0.0,0.0,1,3.3
+"Kasbah, Greater Kailash (GK) 1",1,4.0,0.0,0.0,1,4.5
+Karkhana,1,2.0,100.0,100.0,1,4.4
+Penrose,1,3.0,0.0,0.0,1,4.5
+Penola,1,2.0,0.0,0.0,1,3.4
+Penjaringan,1,3.0,0.0,0.0,1,4.9
+Peer Gate Area,1,2.0,0.0,0.0,1,4.1
+Paynesville,1,4.0,0.0,0.0,1,2.6
+Kaimuki,1,1.0,0.0,0.0,1,4.7
+Kailua Kona,1,3.0,0.0,0.0,1,4.7
+Kahuku,1,2.0,0.0,0.0,1,4.5
+Kad۱k�_y Merkez,1,3.0,0.0,0.0,1,3.7
+Kadru,1,3.0,0.0,0.0,1,3.6
+KS Rao Nagar,1,3.0,0.0,0.0,1,3.7
+"Post Office Center, Illovo",1,4.0,0.0,0.0,1,4.4
+"Portman Mews South, Marble Arch",1,3.0,0.0,100.0,1,4.5
+"Pont��o Lago Sul, Lago Sul",1,4.0,0.0,0.0,1,3.2
+Pondok Aren,1,3.0,0.0,0.0,1,4.9
+Podanur,1,2.0,0.0,0.0,1,3.8
+"Plaza Mall, MG Road",1,4.0,0.0,100.0,1,3.0
+"Plaza Festival, Kuningan",1,3.0,0.0,0.0,1,4.3
+Pinheiros,1,4.0,0.0,0.0,1,4.3
+"Piccadily Hotel, Janakpuri",1,4.0,0.0,100.0,1,2.6
+"Phoenix Market City, Viman Nagar",1,3.0,100.0,100.0,1,4.5
+Ittige Gudu,1,4.0,0.0,0.0,1,3.8
+K Hotel,1,3.0,0.0,100.0,0,
+Jumeirah 1,1,3.0,100.0,0.0,1,4.5
+"Jukaso It Suites, Sector 14",1,3.0,0.0,100.0,1,2.8
+Juhu,1,3.0,0.0,0.0,1,3.8
+Jor Bagh,1,1.0,0.0,0.0,1,3.1
+Johnston,1,1.0,0.0,0.0,1,4.0
+Jewellery Quarter,1,4.0,0.0,0.0,1,4.1
+"R Deccan Mall, JM Road",1,3.0,0.0,0.0,1,4.5
+"Quest Mall, Ballygunge",1,3.0,0.0,0.0,1,4.4
+"Prozone Mall, Chicalthana",1,2.0,0.0,0.0,1,3.4
+Princeton,1,4.0,0.0,0.0,1,4.0
+Pratap Nagar,1,2.0,0.0,0.0,1,4.5
+Prahlad Nagar,1,3.0,100.0,0.0,1,4.5
+Potrero,1,2.0,0.0,0.0,1,3.3
+Kankanady,1,4.0,0.0,0.0,1,3.7
+Inverloch,1,1.0,0.0,0.0,1,3.7
+"International Business Center, Piplod",1,3.0,0.0,0.0,1,4.2
+"Infiniti Hotel, Vijay Nagar",1,4.0,0.0,0.0,1,4.1
+Indraprastha Colony,1,1.0,0.0,0.0,0,
+Indian Rocks/Indian Shores,1,3.0,0.0,0.0,1,4.2
+Illovo,1,3.0,0.0,0.0,1,4.2
+Rajguru Nagar,1,3.0,0.0,0.0,1,3.9
+"Rajagiriya, Colombo",1,3.0,0.0,0.0,1,4.1
+"Radisson Blu, Sector 18, Noida",1,4.0,0.0,100.0,1,3.5
+"Radisson Blu, Hindpiri",1,4.0,0.0,0.0,1,3.4
+"Radisson Blu Hotel, Vijay Nagar",1,4.0,0.0,0.0,1,3.8
+RA Puram,1,3.0,100.0,100.0,1,4.3
+Jagadamba Junction,1,1.0,0.0,0.0,1,3.7
+JW Marriott New Delhi,1,4.0,0.0,100.0,1,3.3
+JP Nagar,1,2.0,0.0,0.0,1,4.6
+"JMD Megapolis Mall, Sohna Road",1,1.0,100.0,0.0,1,3.4
+"Royal Inn, Hazratganj",1,3.0,0.0,0.0,1,4.2
+Rosebank,1,4.0,0.0,0.0,1,4.5
+Rock Spring,1,1.0,0.0,0.0,1,4.1
+"Robertson Quay, Singapore River",1,4.0,0.0,0.0,1,3.2
+"Riverside Mall, Gomti Nagar",1,4.0,0.0,0.0,1,4.7
+Restaurant Row,1,4.0,0.0,0.0,1,4.4
+Residency Road,1,3.0,0.0,0.0,1,4.2
+Renaissance Lucknow Hotel,1,4.0,0.0,0.0,1,4.2
+Ravet,1,3.0,100.0,100.0,1,4.2
+"Rave Moti, Kakadeo",1,3.0,0.0,0.0,1,3.8
+"Rave 3, Tilak Nagar",1,4.0,0.0,0.0,1,3.9
+"Ramee Guestline Hotel, Juhu",1,3.0,0.0,0.0,1,4.0
+Ramdaspeth,1,3.0,0.0,0.0,1,4.0
+Ramapuram,1,2.0,100.0,100.0,1,4.4
+"Ramada Gurgaon Central, Sector 44",1,3.0,0.0,100.0,1,3.5
+Rakabganj,1,2.0,0.0,0.0,1,4.1
+"Sahara Centre, Al Nahda",1,4.0,100.0,0.0,1,4.1
+Sagar Nagar,1,2.0,0.0,0.0,1,3.6
+Sadar Bazaar,1,2.0,0.0,0.0,1,4.0
+Sadar,1,3.0,100.0,0.0,1,4.2
+IIT Kanpur,1,2.0,0.0,0.0,1,3.5
+"IBIS Hotel, Golf Course Road",1,3.0,0.0,100.0,1,2.7
+"Hyatt Regency, Rajguru Nagar",1,4.0,0.0,0.0,1,4.3
+Huskisson,1,2.0,0.0,0.0,1,4.1
+"Hotel Unique, Jardim Paulista",1,4.0,0.0,0.0,1,4.8
+"Hotel Shangri-La, Sudirman",1,3.0,0.0,0.0,1,4.6
+Hotel Royal Cliff,1,4.0,0.0,0.0,1,4.0
+"Hotel Novotel, Maharani Peta",1,4.0,0.0,0.0,1,4.1
+"SSK Solitaire, Satpur",1,3.0,0.0,0.0,1,3.4
+"SRS Mall, Sector 12, Faridabad",1,1.0,0.0,0.0,0,
+"SMS Hotel, Peelamedu",1,1.0,0.0,0.0,1,4.3
+Rushikonda,1,2.0,0.0,0.0,1,4.0
+"Hill Road, Bandra West",1,3.0,100.0,100.0,1,4.1
+Heritage Town,1,2.0,0.0,0.0,1,3.7
+Henderson,1,3.0,0.0,0.0,1,4.5
+Haymarket,1,2.0,0.0,0.0,1,4.5
+"Hotel Maurya, Lodipur",1,4.0,0.0,0.0,1,3.7
+"Hotel Intercontinental Doha, Westbay",1,4.0,0.0,0.0,1,3.7
+"Hotel GreenPark, Vizag",1,3.0,0.0,0.0,1,4.4
+"Hotel Green Olive, Nirala Bazar",1,3.0,0.0,0.0,1,3.6
+"Hotel Express Towers, Alkapuri",1,2.0,0.0,0.0,1,4.0
+"Hotel De Pondicherry, White Town",1,4.0,0.0,0.0,1,3.5
+"Hotel Clarks Amer, Malviya Nagar",1,4.0,100.0,0.0,1,4.9
+"Hotel Capitol Hill, Hindpiri",1,3.0,0.0,0.0,1,3.7
+Santhome,1,2.0,100.0,100.0,1,4.3
+Santa Teresa,1,4.0,0.0,0.0,1,4.7
+Sanford,1,3.0,0.0,0.0,1,4.8
+Sainikpuri,1,2.0,0.0,100.0,1,4.6
+Harborne,1,2.0,0.0,0.0,1,4.2
+Handsworth,1,2.0,0.0,0.0,1,3.6
+Hampankatta,1,2.0,0.0,0.0,1,3.6
+Hamilton,1,3.0,0.0,0.0,1,4.4
+Halwan Suburb,1,4.0,100.0,0.0,1,3.8
+"Haji Lane, Rochor",1,2.0,0.0,0.0,1,4.2
+HIG-LIG,1,1.0,0.0,0.0,1,4.1
+G��vea,1,4.0,0.0,0.0,1,4.9
+Gulmohar Colony,1,2.0,0.0,0.0,1,3.8
+"Sayaji Hotel, Vijay Nagar",1,4.0,0.0,0.0,1,4.3
+Sayaji Hotel,1,4.0,0.0,0.0,1,4.3
+Satwa,1,3.0,100.0,100.0,1,4.4
+Sarabha Nagar,1,2.0,0.0,0.0,1,4.2
+"Holiday Inn, Aerocity",1,3.0,0.0,0.0,1,3.3
+Holiday Inn Express & Suites,1,3.0,0.0,100.0,1,4.3
+"Hillcrest, Bukit Timah",1,4.0,0.0,0.0,1,4.1
+"Golden Square, City Light",1,3.0,0.0,0.0,1,3.7
+Godaulia,1,1.0,0.0,0.0,1,4.1
+"Glenfair Boulevard, Lynnwood  ",1,4.0,0.0,0.0,1,3.8
+Ghatlodia,1,3.0,0.0,0.0,1,4.3
+"Ghanem Business Center, Fereej Bin Mahmoud",1,4.0,0.0,0.0,1,4.0
+Garsfontein,1,4.0,0.0,0.0,1,4.3
+"Sector 15, Dwarka",1,1.0,0.0,0.0,1,3.1
+Sector 127,1,1.0,0.0,0.0,0,
+Grovetown,1,1.0,0.0,0.0,1,4.2
+Greenside,1,4.0,0.0,0.0,1,4.3
+"Greenlyn Village, Menlopark, Near Lynnwood",1,3.0,0.0,0.0,1,4.4
+Greater South Side,1,1.0,0.0,0.0,1,4.1
+"Grand Hotel, MG Road",1,3.0,0.0,0.0,1,4.2
+"Gourmet Hub, Pashim Vihar",1,2.0,100.0,0.0,1,3.4
+Gopalapuram,1,1.0,100.0,0.0,1,4.2
+Hathi Gate,1,1.0,0.0,0.0,1,4.0
+Forrest,1,2.0,0.0,0.0,1,3.7
+Flaxton,1,3.0,0.0,0.0,1,3.5
+Festival City,1,4.0,0.0,0.0,1,4.5
+Fernley,1,1.0,0.0,0.0,1,3.7
+Fereej Bin Mahmoud,1,2.0,0.0,0.0,1,4.3
+"Garden of Five Senses, Saket",1,4.0,0.0,100.0,1,4.2
+Gandhipuram,1,3.0,100.0,0.0,1,4.6
+Gandhi Nagar,1,3.0,0.0,0.0,1,3.3
+"Gandaria City Mall, Gandaria",1,3.0,0.0,0.0,1,3.9
+"Galeria River, Copacabana",1,3.0,0.0,0.0,1,4.8
+Gajapati Nagar,1,2.0,0.0,0.0,1,3.7
+Gachibowli,1,3.0,0.0,100.0,1,3.8
+Fountainbridge,1,3.0,0.0,0.0,1,3.9
+Golpark,1,2.0,0.0,0.0,1,4.2
+Golf Course,1,2.0,0.0,0.0,0,
+"Goldfinch Hotel, Balmatta",1,4.0,0.0,0.0,1,3.5
+Dr. Zakir Hussain Marg,1,1.0,0.0,0.0,1,2.9
+Doora,1,1.0,0.0,0.0,1,4.2
+Diwalipura,1,3.0,0.0,0.0,1,3.8
+Fatmawati,1,3.0,0.0,0.0,1,4.6
+Fairground,1,4.0,0.0,0.0,1,4.1
+"Express Avenue Mall,  Royapettah",1,3.0,100.0,100.0,1,4.8
+Emirg��n,1,3.0,0.0,0.0,1,4.2
+Emek,1,3.0,0.0,0.0,1,4.4
+Elgin,1,3.0,100.0,100.0,1,4.0
+"Edsa Shangri-La, Ortigas, Mandaluyong City",1,4.0,0.0,100.0,1,4.4
+Edgbaston,1,3.0,0.0,0.0,1,4.0
+"Fortune Select Global, MG Road",1,4.0,0.0,100.0,1,2.6
+"Fort, Colombo 01",1,4.0,0.0,0.0,1,4.0
+Fort Street,1,1.0,0.0,0.0,1,4.9
+Fort Kochi,1,2.0,0.0,0.0,1,4.2
+Fort,1,3.0,0.0,0.0,1,4.2
+Dispur,1,2.0,0.0,0.0,1,4.1
+Disney World Area,1,3.0,0.0,0.0,1,4.5
+Dikmen,1,3.0,0.0,0.0,1,4.5
+Digbeth,1,2.0,0.0,0.0,1,3.8
+Dicky Beach,1,1.0,0.0,0.0,1,3.6
+Dhantoli,1,3.0,0.0,0.0,1,4.3
+"Devraj Niwas, Bani Park",1,3.0,0.0,0.0,1,4.0
+Deira City Centre Area,1,3.0,0.0,100.0,1,4.9
+"Dehiwala, Colombo",1,2.0,0.0,0.0,1,3.5
+Sector 83,1,1.0,0.0,0.0,1,3.2
+Sector 70,1,2.0,100.0,0.0,1,4.3
+Sector 6,1,1.0,0.0,0.0,1,3.1
+East Ballina,1,2.0,0.0,0.0,1,4.1
+"Duxton Hill, Outram",1,4.0,0.0,0.0,1,3.9
+Durga Puri,1,1.0,0.0,0.0,1,2.9
+Dubai Media City,1,3.0,0.0,100.0,1,4.8
+Shivala,1,4.0,0.0,0.0,1,3.5
+Sheikh Sarai,1,1.0,0.0,0.0,1,3.1
+Shastri Park,1,2.0,0.0,0.0,0,
+"D'arblay Street, Soho",1,3.0,0.0,0.0,1,4.5
+"Cyber Greens, DLF Cyber City",1,2.0,100.0,0.0,1,2.8
+"Crowne Plaza Abu Dhabi, Al Markaziya",1,4.0,100.0,100.0,1,4.4
+Covent Garden,1,2.0,0.0,100.0,1,4.1
+Shastri Nagar,1,2.0,0.0,0.0,1,4.6
+Shahgunj,1,2.0,0.0,0.0,1,3.3
+Setor De Clubes Esportivos Sul,1,4.0,0.0,0.0,1,4.9
+DIFC,1,4.0,0.0,100.0,1,4.9
+Deccan Gymkhana,1,3.0,0.0,0.0,1,4.8
+De Waterkant,1,3.0,0.0,0.0,1,4.0
+Dayal Bagh,1,1.0,0.0,0.0,0,
+"Dalma Mall, Mussafah Sanaiya",1,3.0,100.0,100.0,1,4.0
+Dago,1,3.0,0.0,0.0,1,4.2
+"Slave Island, Colombo 02",1,2.0,0.0,0.0,1,4.1
+"Sky City Metro, Auckland CBD",1,3.0,0.0,0.0,1,4.0
+Six Mile,1,2.0,0.0,0.0,1,4.0
+"Courtyard by Marriott Agra, Tajganj",1,4.0,0.0,0.0,1,4.0
+"Courtyard By Marriott, Satellite",1,3.0,0.0,0.0,1,3.6
+"Country Inn & Suites, Sohna Road",1,3.0,0.0,100.0,1,3.4
+"Country Inn & Suites by Carlson, Gurgaon",1,3.0,0.0,100.0,1,3.8
+"Country Inn & Suites By Carlson, Udyog Vihar",1,4.0,0.0,100.0,1,3.5
+Consort,1,2.0,0.0,0.0,1,3.0
+"Conduit Street, Mayfair",1,4.0,0.0,0.0,1,4.5
+Colmore Business District,1,4.0,0.0,0.0,1,4.5
+"Silver Spring Arcade, Science City Area",1,3.0,0.0,100.0,1,4.1
+"Silver Arc Mall, Gurdev Nagar",1,3.0,0.0,0.0,1,3.8
+"Shopping Morumbi, Santo Amaro",1,2.0,0.0,0.0,0,
+"Shopping Metr�� Santa Cruz, Vila Mariana",1,3.0,0.0,0.0,0,
+"Shopping Iguatemi, Lago Norte",1,4.0,0.0,0.0,1,3.3
+Clearwater,1,2.0,0.0,0.0,1,4.6
+Clatskanie,1,1.0,0.0,0.0,1,4.3
+Clarkesville,1,1.0,0.0,0.0,1,4.1
+Claremont,1,3.0,0.0,0.0,1,3.9
+City and Suburban,1,4.0,0.0,0.0,1,4.9
+"City Hall, Downtown Core",1,4.0,0.0,0.0,1,3.8
+"City Centre Mall, Rohini",1,3.0,0.0,100.0,1,3.4
+"City Center, Parijat Nagar",1,4.0,0.0,0.0,1,3.8
+Church Street District,1,3.0,0.0,0.0,1,4.4
+Southern Avenue,1,3.0,0.0,100.0,1,4.0
+South Sioux City,1,4.0,0.0,0.0,1,3.5
+Souq Waqif,1,4.0,0.0,100.0,1,4.7
+"Solenad 3, Don Jose, Santa Rosa",1,3.0,0.0,0.0,1,4.0
+"Sofitel Philippine Plaza Manila, Pasay City",1,4.0,0.0,100.0,1,4.9
+Smethwick,1,2.0,0.0,0.0,1,3.8
+Small Heath,1,1.0,0.0,0.0,1,3.1
+Chittoor Road,1,3.0,0.0,0.0,1,4.6
+"Chinatown, Outram",1,4.0,0.0,0.0,1,3.1
+Chicalthana,1,3.0,0.0,0.0,1,3.3
+Chhatarpur,1,2.0,100.0,0.0,1,2.7
+Chelsea,1,4.0,0.0,0.0,1,4.7
+Chatsworth,1,1.0,0.0,0.0,1,3.9
+Chatham-Kent,1,2.0,0.0,0.0,1,3.7
+"Charlotte Street, Fitzrovia",1,3.0,0.0,0.0,1,4.6
+"Sungai Pinang, Rochor",1,3.0,0.0,0.0,1,3.8
+Sunderpur,1,3.0,0.0,0.0,1,3.5
+Sudoeste,1,2.0,0.0,0.0,1,3.6
+"Status Club, Kanpur Cantonment",1,4.0,0.0,0.0,1,4.3
+"Spring City Mall, Doranda",1,2.0,0.0,0.0,1,3.5
+"Spot 18 Mall, Pimple Saudagar",1,4.0,100.0,100.0,1,3.6
+Sparkhill,1,3.0,0.0,0.0,1,3.7
+Cochrane,1,2.0,0.0,0.0,1,3.1
+"Tavistock Court, Covent Garden",1,2.0,0.0,0.0,1,4.1
+Tanunda,1,3.0,0.0,0.0,1,4.4
+Tanjung Duren,1,3.0,0.0,0.0,1,3.4
+"Taman Impian Jaya Ancol, Ancol",1,3.0,0.0,0.0,1,4.9
+Chandigarh Industrial Area,1,2.0,100.0,0.0,1,3.7
+"Century City Mall, Poblacion, Makati City",1,3.0,0.0,100.0,1,4.8
+Centro,1,4.0,0.0,0.0,1,4.8
+"Central Arcade, DLF Phase 2, Gurgaon",1,2.0,100.0,0.0,1,3.9
+"Centaur Hotel, Aerocity",1,3.0,0.0,0.0,0,
+Cengkareng,1,3.0,0.0,0.0,1,4.9
+Tagore Town,1,2.0,0.0,0.0,1,3.5
+Tagaytay City,1,3.0,0.0,100.0,1,4.5
+"T3 Domestic Arrival, Aerocity",1,1.0,0.0,0.0,1,3.2
+Sylvester,1,1.0,0.0,0.0,1,3.4
+Chubbuck,1,3.0,0.0,0.0,1,3.5
+"Chokhi Dhani Village Resort, Tonk Road",1,3.0,0.0,0.0,1,4.3
+"Cavendish Square, Claremont",1,4.0,0.0,0.0,1,4.1
+Cavelossim,1,4.0,0.0,0.0,1,4.6
+"Caravan Complex, Al Hilal",1,3.0,0.0,0.0,1,3.6
+"Cantonment Road, Outram",1,4.0,0.0,0.0,1,3.8
+Camac Street Area,1,3.0,0.0,100.0,1,4.4
+"Calangute Beach, Calangute",1,4.0,0.0,0.0,1,4.3
+Calangute,1,3.0,0.0,0.0,1,3.7
+Caddebostan,1,4.0,0.0,0.0,1,4.9
+"CMR Central Mall, Maddilapalem",1,2.0,0.0,0.0,1,4.6
+"CITY WALK, Al Safa",1,3.0,0.0,100.0,1,4.5
+C G Road,1,3.0,100.0,0.0,1,3.8
+"The Claremont, MG Road",1,4.0,0.0,100.0,1,3.0
+Thamrin,1,3.0,0.0,0.0,1,4.3
+Thaltej,1,3.0,0.0,0.0,1,4.1
+"Telok Ayer Street, Outram",1,3.0,0.0,0.0,1,3.9
+Tebet,1,3.0,0.0,0.0,1,4.0
+"Bryanston Shopping Centre, Bryanston",1,4.0,0.0,0.0,1,4.4
+"Broadwick Street, Soho",1,4.0,0.0,100.0,1,4.7
+"Brindleyplace, Broad Street",1,3.0,0.0,100.0,1,4.0
+Brindleyplace,1,1.0,0.0,0.0,1,3.7
+"Bras�_lia Shopping, Asa Norte",1,4.0,0.0,0.0,1,4.2
+Braselton,1,2.0,0.0,0.0,1,4.4
+"Boundary Street, Shoreditch",1,3.0,0.0,0.0,1,4.5
+Borivali East,1,3.0,0.0,0.0,1,4.0
+Bonifacio Global City,1,4.0,0.0,100.0,1,4.4
+Bonaire,1,2.0,0.0,0.0,1,3.9
+"The Langham Hotel, Auckland CBD",1,4.0,0.0,0.0,1,4.7
+"The Landmark Hotel, Mall Road",1,4.0,0.0,0.0,1,3.9
+"The Gate, Dafna",1,4.0,0.0,0.0,1,3.9
+"The Galgotias, Sector 23",1,3.0,0.0,100.0,1,2.7
+"The Fern, Sola",1,3.0,0.0,0.0,1,4.1
+"The Crown, Nayapalli",1,3.0,0.0,0.0,1,4.3
+"BluPetal Hotel, Koramangala",1,3.0,100.0,100.0,1,4.1
+Blackfoot,1,1.0,0.0,0.0,1,3.7
+"Bishopsgate, City Of London",1,3.0,0.0,0.0,1,4.9
+Bhavathi,1,2.0,0.0,0.0,1,4.2
+Be��ikta�� Merkez,1,3.0,0.0,0.0,1,4.2
+Betalbatim,1,4.0,0.0,0.0,1,4.4
+"Best Western Taurus Hotel, Mahipalpur",1,3.0,0.0,100.0,1,2.7
+"The St. Regis, Westbay",1,4.0,0.0,0.0,1,4.4
+"The Sapphire Mall, Sohna Road",1,2.0,0.0,0.0,1,3.3
+"The Royal Retreat, Bariatu",1,3.0,0.0,0.0,1,3.5
+"The Pllazio Hotel, Sector 29",1,4.0,0.0,100.0,1,3.6
+"The Park, Lawsons Bay",1,4.0,0.0,0.0,1,3.8
+"The Ocean Pearl, Kodailbail",1,2.0,0.0,0.0,1,3.7
+"The Oberoi, Udyog Vihar",1,4.0,0.0,0.0,1,3.2
+The Milk District,1,2.0,0.0,0.0,1,4.9
+"The Mailbox, Broad Street",1,2.0,0.0,0.0,1,4.0
+"Bayfront Subzone, Downtown Core",1,4.0,0.0,0.0,1,4.0
+"Bayfront Avenue, Downtown Core",1,4.0,0.0,0.0,1,3.4
+"Barwa Towers, Al Sadd",1,4.0,0.0,0.0,1,4.9
+Barsha 2,1,3.0,0.0,100.0,1,4.5
+Barra da Tijuca,1,4.0,0.0,0.0,1,4.0
+Tughlakabad Institutional Area,1,2.0,0.0,0.0,1,3.7
+Trilokpuri,1,1.0,0.0,0.0,0,
+Trentham East,1,2.0,0.0,0.0,1,4.1
+Trade Centre Area,1,3.0,100.0,0.0,1,3.7
+Tonk Road,1,3.0,0.0,0.0,1,4.3
+Tollcross,1,2.0,0.0,0.0,1,4.0
+Tilak Marg,1,1.0,0.0,0.0,0,
+Tijuca,1,3.0,0.0,0.0,1,4.6
+"The Westin Doha Hotel & Spa, Fereej Bin Mahmoud",1,4.0,0.0,0.0,1,4.3
+Bogor Utara,1,3.0,0.0,0.0,1,4.0
+Bogor Timur,1,2.0,0.0,0.0,1,3.7
+Balmoral,1,2.0,0.0,0.0,1,4.3
+Balingup,1,2.0,0.0,0.0,1,3.2
+"Balewadi High Street, Balewadi",1,3.0,0.0,100.0,1,4.5
+Badkal Lake,1,1.0,0.0,0.0,0,
+BRS Nagar,1,3.0,0.0,0.0,1,4.1
+"BGC Stopover Pavillion, Bonifacio Global City",1,2.0,0.0,0.0,1,4.5
+Azad Nagar,1,2.0,0.0,0.0,1,4.0
+Unit 4,1,1.0,0.0,0.0,1,3.5
+Umm Hurair,1,3.0,100.0,100.0,1,4.3
+"UP Town Center, Diliman, Quezon City",1,3.0,0.0,0.0,1,4.8
+UB City,1,3.0,0.0,0.0,1,4.4
+"Twelve Picardy Place, New Town",1,4.0,0.0,0.0,1,4.2
+Beechworth,1,2.0,0.0,0.0,1,4.6
+Bebek,1,2.0,0.0,0.0,1,4.9
+Beaverdale,1,3.0,0.0,0.0,1,4.5
+"Beak Street, Soho",1,2.0,0.0,0.0,1,4.9
+"Venetian Village, Al Maqtaa",1,4.0,0.0,100.0,1,4.9
+Arya Nagar,1,2.0,0.0,0.0,1,3.3
+Armidale,1,2.0,0.0,0.0,1,3.5
+"Armada AVM, S�_���_t�_z�_, Yenimahalle",1,3.0,0.0,0.0,1,4.2
+"Archer Street, Soho",1,3.0,0.0,0.0,1,4.5
+Arambol,1,3.0,0.0,0.0,1,4.6
+"Anjuna Beach, Anjuna",1,4.0,0.0,0.0,1,3.5
+"Andaz Delhi, Aerocity",1,3.0,0.0,100.0,1,3.0
+Anandpuri,1,2.0,0.0,0.0,1,3.5
+Vagator,1,4.0,0.0,0.0,1,4.2
+Urca,1,3.0,0.0,0.0,1,4.3
+Urbandale,1,2.0,0.0,0.0,1,3.8
+Attavar,1,2.0,0.0,0.0,1,3.6
+Athlone,1,3.0,0.0,0.0,1,3.7
+Asmal۱mescit,1,2.0,0.0,0.0,1,4.7
+Ashram Road,1,4.0,0.0,0.0,1,3.7
+Vile Parle East,1,3.0,100.0,100.0,1,3.6
+Aminabad,1,1.0,0.0,0.0,1,4.9
+Ambavadi,1,3.0,0.0,0.0,1,4.2
+Alum Rock,1,1.0,0.0,0.0,1,2.8
+"Albemarle Street, Mayfair",1,4.0,0.0,100.0,1,4.7
+"Alam Sutera Town Center, Serpong Utara",1,3.0,0.0,0.0,1,3.7
+"Al Qasba, Al Khan",1,4.0,100.0,0.0,1,4.2
+Vila S��nia,1,4.0,0.0,0.0,1,4.1
+Vila Mariana,1,3.0,0.0,0.0,1,4.6
+Vila Maria,1,4.0,0.0,0.0,1,4.4
+Vidhyadhar Nagar,1,2.0,100.0,0.0,1,3.7
+"Victoria, Rochor",1,4.0,0.0,0.0,1,3.2
+Victor Harbor,1,2.0,0.0,0.0,1,3.6
+"Vibe by The LaLit Traveller, Mathura Road",1,3.0,0.0,100.0,1,3.3
+"Versova, Andheri West",1,3.0,100.0,100.0,1,4.1
+Vernonia,1,1.0,0.0,0.0,1,4.3
+Windermere,1,3.0,0.0,0.0,1,4.9
+�ukurambar,1,2.0,0.0,0.0,1,3.4
+"12th Square Building, Banjara Hills",1,3.0,100.0,100.0,1,4.3
+�ayyolu,1,2.0,0.0,0.0,1,4.3
+"A Hotel, Gurdev Nagar",1,2.0,0.0,0.0,1,3.6
+Winchester Bay,1,2.0,0.0,0.0,1,3.2
+"Westend Mall, Rajguru Nagar",1,3.0,0.0,0.0,1,3.9
+West Park,1,4.0,0.0,0.0,1,4.9
+"West Gate Mall, Rajouri Garden",1,3.0,0.0,100.0,1,3.5
+Weirton,1,2.0,0.0,0.0,1,3.9
+"Waterglen Shopping Centre, Garsfontein",1,3.0,0.0,0.0,1,4.0
+"Waterfall Corner Mall, Midrand",1,4.0,0.0,0.0,1,3.8
+Al Nud,1,3.0,0.0,0.0,1,4.2
+Al Nasr,1,4.0,0.0,0.0,1,3.8
+Al Mushrif,1,3.0,0.0,0.0,1,4.2
+Al Muntazah,1,3.0,0.0,0.0,1,3.8
+Mc Millan,1,1.0,0.0,0.0,1,2.4
+Mayfield,1,2.0,0.0,0.0,1,2.9
+"Mayfair Lagoon, Jayadev Vihar",1,3.0,0.0,0.0,1,4.1
+"Maurya Lok, Fraser Road Area",1,2.0,0.0,0.0,1,3.6
+Marshalltown,1,4.0,0.0,0.0,1,4.9
+Marion,1,2.0,0.0,0.0,1,4.7
+Mansingh Road,1,1.0,0.0,0.0,0,
+"Z Square Mall, Mall Road",1,3.0,0.0,0.0,1,4.0
+Y۱ld۱zevler,1,2.0,0.0,0.0,1,4.7
+Yorkton,1,2.0,0.0,0.0,1,3.3
+Ybor City,1,3.0,0.0,0.0,1,4.4
+"Yas Mall, Yas Island",1,4.0,0.0,0.0,1,4.6
+YN Road,1,3.0,0.0,0.0,1,4.0
+Wynyard Quarter,1,4.0,0.0,0.0,1,4.6
+"Worldmark 3, Aerocity",1,2.0,0.0,0.0,0,
+"Woods Resort, Gurgaon",1,3.0,0.0,100.0,1,3.2

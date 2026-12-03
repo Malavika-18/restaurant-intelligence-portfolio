@@ -1,0 +1,1910 @@
+City,Price range,Actual_Primary_Cuisine,Predicted_Primary_Cuisine
+Sandton,4,Other,Other
+Noida,2,North Indian,North Indian
+New Delhi,2,Pizza,North Indian
+Gurgaon,2,Mughlai,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,3,Biryani,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,4,North Indian,Other
+Noida,1,Chinese,North Indian
+Sharjah,4,American,Other
+New Delhi,1,Mughlai,North Indian
+Gurgaon,2,American,North Indian
+Noida,1,Street Food,North Indian
+Gurgaon,1,North Indian,North Indian
+Guwahati,2,Cafe,Cafe
+New Delhi,1,South Indian,Mithai
+New Delhi,1,Biryani,Bakery
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,Cafe,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,3,North Indian,Other
+New Delhi,1,Street Food,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Mughlai,Mughlai
+Tampa Bay,2,Other,Other
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,2,American,Fast Food
+Gurgaon,2,Biryani,Other
+Noida,2,Other,North Indian
+New Delhi,4,Continental,Other
+Gurgaon,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,Fast Food
+Noida,2,Fast Food,North Indian
+New Delhi,2,Mughlai,North Indian
+Sioux City,1,Other,Other
+Gurgaon,2,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Noida,1,South Indian,North Indian
+New Delhi,4,Continental,Other
+Noida,1,North Indian,North Indian
+New Delhi,2,Continental,Other
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Mithai,Fast Food
+Noida,1,North Indian,North Indian
+Gurgaon,3,Other,Other
+Noida,2,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+Guwahati,1,Chinese,North Indian
+Noida,1,Other,North Indian
+New Delhi,4,Chinese,Other
+Ghaziabad,2,South Indian,North Indian
+New Delhi,2,South Indian,Pizza
+Gurgaon,2,North Indian,Chinese
+New Delhi,1,Burger,North Indian
+Noida,1,Cafe,Ice Cream
+Rest of Hawaii,3,American,Other
+Faridabad,2,North Indian,North Indian
+Gurgaon,1,North Indian,North Indian
+Pensacola,3,Other,Other
+New Delhi,1,Street Food,North Indian
+Gurgaon,1,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+Ankara,3,Cafe,Other
+Lucknow,3,North Indian,North Indian
+Noida,1,North Indian,North Indian
+Mangalore,3,Chinese,North Indian
+New Delhi,2,Mughlai,North Indian
+Sioux City,1,American,Other
+New Delhi,1,Street Food,North Indian
+New Delhi,4,North Indian,Other
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Other,Fast Food
+Gurgaon,2,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,Bakery
+Tampa Bay,2,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Italian,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,1,Fast Food,North Indian
+Faridabad,2,Cafe,North Indian
+New Delhi,1,Fast Food,Other
+Noida,1,Cafe,North Indian
+Gurgaon,2,American,North Indian
+New Delhi,1,Other,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,4,Other,Continental
+New Delhi,1,Cafe,North Indian
+New Delhi,3,Other,American
+Gurgaon,1,North Indian,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,1,Street Food,Fast Food
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Bakery,North Indian
+Gurgaon,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,North Indian,Chinese
+New Delhi,1,South Indian,Fast Food
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,Bakery,North Indian
+Gurgaon,1,Chinese,North Indian
+Noida,1,Street Food,North Indian
+Gurgaon,1,North Indian,North Indian
+Noida,2,North Indian,North Indian
+Colombo,3,Chinese,Other
+Vadodara,4,Italian,North Indian
+New Delhi,4,Italian,Other
+New Delhi,3,Other,Other
+New Delhi,1,Chinese,Fast Food
+Ranchi,4,North Indian,North Indian
+Chandigarh,2,North Indian,North Indian
+New Delhi,1,Street Food,Chinese
+New Delhi,3,North Indian,Other
+New Delhi,1,South Indian,North Indian
+New Delhi,3,Italian,Italian
+New Delhi,1,Other,North Indian
+London,2,Other,Other
+Mumbai,3,Cafe,North Indian
+New Delhi,1,Bakery,North Indian
+S��o Paulo,4,Other,Other
+New Delhi,2,North Indian,Bakery
+Sioux City,2,Other,Other
+Aurangabad,2,Pizza,North Indian
+Mumbai,2,Other,North Indian
+Noida,2,Chinese,North Indian
+Sioux City,1,Other,Other
+New Delhi,2,North Indian,North Indian
+New Delhi,4,Other,Other
+New Delhi,2,North Indian,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Cafe,North Indian
+New Delhi,2,Biryani,North Indian
+New Delhi,3,American,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Other,Chinese
+Patna,2,North Indian,North Indian
+New Delhi,2,Desserts,North Indian
+New Delhi,2,Italian,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,1,Chinese,North Indian
+Faridabad,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,4,Other,Other
+New Delhi,3,Other,North Indian
+Auckland,4,Other,Other
+Gurgaon,2,Chinese,North Indian
+New Delhi,2,Cafe,Cafe
+Pretoria,4,Other,Italian
+Noida,2,American,North Indian
+New Delhi,2,Fast Food,American
+New Delhi,1,North Indian,Chinese
+New Delhi,1,South Indian,Chinese
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,2,North Indian,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,1,Bakery,Fast Food
+Ranchi,1,North Indian,North Indian
+Gurgaon,2,Pizza,North Indian
+Gurgaon,3,North Indian,North Indian
+Noida,1,Chinese,North Indian
+New Delhi,1,Raw Meats,North Indian
+New Delhi,1,North Indian,North Indian
+Nagpur,1,Continental,North Indian
+Gurgaon,1,Cafe,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,Fast Food
+Noida,2,Biryani,North Indian
+Ahmedabad,3,Continental,North Indian
+New Delhi,2,Pizza,North Indian
+Noida,2,Bakery,North Indian
+New Delhi,1,Other,North Indian
+Noida,3,Chinese,North Indian
+Guwahati,2,Cafe,Cafe
+New Delhi,4,Continental,Other
+Gurgaon,1,Other,Street Food
+Ludhiana,2,Cafe,North Indian
+Gurgaon,2,North Indian,North Indian
+Noida,1,Bakery,North Indian
+Des Moines,3,Italian,Other
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Athens,3,Italian,Other
+Gurgaon,1,Fast Food,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+Gurgaon,2,Bakery,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Noida,2,Other,North Indian
+Gurgaon,1,Chinese,North Indian
+Chennai,3,Continental,North Indian
+Gurgaon,1,Other,North Indian
+New Delhi,1,Fast Food,Fast Food
+Mangalore,2,Cafe,North Indian
+Faridabad,2,Italian,North Indian
+Davenport,1,Other,Other
+Kochi,2,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Chinese,Fast Food
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Fast Food,Cafe
+New Delhi,1,Mithai,North Indian
+New Delhi,2,North Indian,North Indian
+Rest of Hawaii,3,Other,Other
+Mysore,3,North Indian,North Indian
+New Delhi,2,Other,Cafe
+New Delhi,1,Chinese,North Indian
+Bhubaneshwar,1,Other,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Ice Cream,Fast Food
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,North Indian,Cafe
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,Mithai
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,North Indian,North Indian
+Kanpur,1,Other,North Indian
+Ghaziabad,2,Burger,North Indian
+Amritsar,3,North Indian,North Indian
+Goa,4,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+Noida,4,Continental,North Indian
+New Delhi,2,North Indian,North Indian
+Ludhiana,2,Cafe,North Indian
+Gurgaon,2,North Indian,North Indian
+Noida,1,Desserts,Fast Food
+New Delhi,1,Chinese,Mithai
+Hyderabad,3,North Indian,Other
+Gurgaon,1,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Mughlai,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,Fast Food
+New Delhi,2,Cafe,North Indian
+New Delhi,2,Chinese,North Indian
+Faridabad,1,Ice Cream,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Mithai,Street Food
+New Delhi,1,Bakery,Bakery
+New Delhi,2,North Indian,North Indian
+Augusta,3,Other,Other
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Chinese,Fast Food
+New Delhi,1,Raw Meats,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Bakery,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,2,North Indian,North Indian
+Faridabad,1,Bakery,North Indian
+Colombo,3,Continental,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Raw Meats,Chinese
+Noida,2,North Indian,North Indian
+New Delhi,2,South Indian,North Indian
+New Delhi,1,North Indian,Bakery
+Dalton,1,Other,American
+New Delhi,1,North Indian,Mithai
+New Delhi,1,Bakery,North Indian
+New Delhi,1,North Indian,North Indian
+Noida,1,Ice Cream,Fast Food
+Noida,2,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,2,Mughlai,North Indian
+New Delhi,2,Chinese,Chinese
+Noida,1,North Indian,North Indian
+Noida,1,Chinese,North Indian
+New Delhi,1,Mughlai,North Indian
+New Delhi,3,Chinese,North Indian
+Nashik,1,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,Burger,North Indian
+New Delhi,1,Raw Meats,North Indian
+Noida,2,Ice Cream,North Indian
+New Delhi,2,Pizza,Burger
+Noida,3,Biryani,North Indian
+Gurgaon,2,Bakery,North Indian
+New Delhi,2,Continental,North Indian
+New Delhi,1,North Indian,Bakery
+Gurgaon,2,Chinese,North Indian
+Gurgaon,1,Chinese,Chinese
+Noida,2,North Indian,North Indian
+Macon,2,Other,Other
+��stanbul,2,Desserts,Cafe
+New Delhi,2,Cafe,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Mughlai,North Indian
+Gurgaon,4,Pizza,North Indian
+New Delhi,3,Continental,Other
+New Delhi,1,Fast Food,South Indian
+New Delhi,1,Street Food,Mithai
+New Delhi,2,Mughlai,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+Des Moines,1,Chinese,Other
+New Delhi,1,Raw Meats,Desserts
+New Delhi,1,Fast Food,North Indian
+Sandton,4,Other,Other
+Kolkata,3,Italian,Other
+Noida,2,North Indian,North Indian
+Wellington City,2,Cafe,Cafe
+New Delhi,1,Fast Food,South Indian
+New Delhi,1,Cafe,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Cafe,Bakery
+New Delhi,1,Bakery,North Indian
+Patna,2,Fast Food,North Indian
+Gurgaon,1,North Indian,Bakery
+Gurgaon,1,Raw Meats,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+Sharjah,2,Fast Food,Other
+Columbus,2,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Faridabad,1,Fast Food,North Indian
+Noida,1,Cafe,North Indian
+New Delhi,3,Italian,Other
+Gurgaon,3,North Indian,Continental
+Wellington City,2,Other,Other
+Gurgaon,1,Cafe,Cafe
+Gainesville,2,Other,American
+Bhubaneshwar,1,Cafe,North Indian
+New Delhi,2,Mithai,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,South Indian,North Indian
+Pocatello,2,Other,Other
+New Delhi,2,Pizza,North Indian
+New Delhi,1,South Indian,North Indian
+Faridabad,1,Raw Meats,North Indian
+New Delhi,1,Mithai,North Indian
+Noida,1,Chinese,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,4,Other,North Indian
+Mangalore,2,Cafe,Chinese
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,South Indian
+New Delhi,3,Other,North Indian
+New Delhi,1,Chinese,Fast Food
+New Delhi,1,Chinese,Fast Food
+New Delhi,1,Mithai,Chinese
+New Delhi,3,Other,North Indian
+New Delhi,3,Pizza,Other
+Noida,2,American,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,1,Cafe,Other
+New Delhi,1,Chinese,North Indian
+Noida,1,Biryani,North Indian
+Gurgaon,1,North Indian,North Indian
+New Delhi,1,Cafe,North Indian
+Gurgaon,2,Fast Food,North Indian
+Bras�_lia,3,Other,Other
+New Delhi,3,Continental,Continental
+Aurangabad,4,North Indian,North Indian
+Jaipur,3,Other,North Indian
+New Delhi,1,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+Davenport,2,American,Other
+Noida,1,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Chinese,Chinese
+Amritsar,1,North Indian,North Indian
+Gurgaon,1,Chinese,North Indian
+Noida,1,North Indian,North Indian
+S��o Paulo,2,Other,Other
+New Delhi,2,Cafe,Cafe
+Gurgaon,1,Mithai,Chinese
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Other,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Street Food,Mithai
+Aurangabad,3,Italian,North Indian
+New Delhi,1,Raw Meats,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+Singapore,4,American,Other
+New Delhi,1,Cafe,North Indian
+New Delhi,1,North Indian,Fast Food
+Mysore,2,North Indian,North Indian
+Surat,3,Pizza,Italian
+New Delhi,2,Other,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,3,Italian,Other
+Noida,2,North Indian,North Indian
+New Delhi,2,Cafe,North Indian
+Noida,1,Fast Food,North Indian
+Noida,1,Italian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,3,Other,Other
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,3,Other,North Indian
+Doha,2,Other,Other
+Noida,1,Chinese,North Indian
+New Delhi,2,Chinese,North Indian
+Lucknow,2,Mughlai,Cafe
+New Delhi,2,Continental,North Indian
+New Delhi,1,North Indian,North Indian
+Ranchi,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Athens,3,American,Other
+London,2,Other,Other
+Gurgaon,3,Pizza,North Indian
+Allahabad,3,Desserts,North Indian
+New Delhi,2,North Indian,North Indian
+Manchester,4,Other,Other
+Gurgaon,1,North Indian,North Indian
+New Delhi,2,North Indian,Chinese
+New Delhi,1,Desserts,North Indian
+New Delhi,4,Pizza,Other
+New Delhi,1,Mithai,Fast Food
+Noida,2,North Indian,North Indian
+New Delhi,2,Fast Food,North Indian
+Gurgaon,1,North Indian,Bakery
+New Delhi,1,South Indian,North Indian
+Noida,1,Bakery,North Indian
+Noida,2,Biryani,North Indian
+New Delhi,1,Desserts,North Indian
+Ahmedabad,3,North Indian,North Indian
+New Delhi,2,South Indian,North Indian
+New Delhi,2,Fast Food,Pizza
+Puducherry,3,Cafe,North Indian
+Gurgaon,2,Other,Cafe
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,Continental,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,3,North Indian,Continental
+New Delhi,1,North Indian,Mughlai
+New Delhi,2,Other,Other
+New Delhi,2,Cafe,North Indian
+New Delhi,1,North Indian,Fast Food
+Puducherry,3,Italian,North Indian
+Noida,1,Chinese,North Indian
+New Delhi,2,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,1,Continental,North Indian
+New Delhi,1,Other,Fast Food
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+Surat,1,Ice Cream,North Indian
+New Delhi,2,Fast Food,North Indian
+Gurgaon,2,American,North Indian
+Rio de Janeiro,4,Italian,Other
+New Delhi,1,Street Food,North Indian
+New Delhi,1,South Indian,Fast Food
+New Delhi,2,Chinese,North Indian
+New Delhi,2,Other,North Indian
+New Delhi,1,Fast Food,North Indian
+Gurgaon,4,Continental,Other
+New Delhi,1,Street Food,North Indian
+New Delhi,1,Fast Food,North Indian
+Faridabad,1,Mithai,North Indian
+Vadodara,2,North Indian,Cafe
+New Delhi,1,Chinese,North Indian
+New Delhi,2,Mughlai,North Indian
+New Delhi,2,North Indian,North Indian
+Mysore,2,North Indian,North Indian
+Gurgaon,2,Cafe,North Indian
+Gurgaon,2,Burger,North Indian
+New Delhi,4,Chinese,Continental
+New Delhi,1,Fast Food,North Indian
+Surat,3,Italian,Chinese
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,2,Burger,North Indian
+New Delhi,4,Other,Other
+New Delhi,2,Pizza,North Indian
+Gurgaon,3,Other,North Indian
+Gurgaon,1,Other,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,2,Pizza,North Indian
+Ankara,3,Other,Other
+New Delhi,3,North Indian,Continental
+New Delhi,1,Mughlai,North Indian
+Noida,2,Fast Food,North Indian
+Ghaziabad,1,Cafe,North Indian
+Pocatello,1,Other,Pizza
+New Delhi,2,Pizza,North Indian
+Noida,1,Desserts,Fast Food
+New Delhi,1,Fast Food,North Indian
+Noida,2,North Indian,Bakery
+New Delhi,1,Bakery,Other
+Noida,2,Other,North Indian
+New Delhi,2,Desserts,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,Chinese,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Fast Food,Chinese
+Gurgaon,2,Italian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,1,North Indian,North Indian
+Gurgaon,3,Other,Continental
+Aurangabad,2,Italian,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Raw Meats,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,1,Desserts,Cafe
+New Delhi,3,North Indian,North Indian
+Cape Town,3,Cafe,Other
+Surat,2,Cafe,South Indian
+Hyderabad,3,Other,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Faridabad,2,Pizza,North Indian
+Noida,1,Biryani,North Indian
+New Delhi,1,Cafe,Fast Food
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Chinese,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+Amritsar,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,South Indian,North Indian
+Noida,2,Cafe,North Indian
+New Delhi,3,North Indian,Cafe
+Bhopal,3,Chinese,North Indian
+Faridabad,1,North Indian,North Indian
+New Delhi,1,Fast Food,Fast Food
+Aurangabad,2,North Indian,North Indian
+Nashik,3,North Indian,North Indian
+New Delhi,1,North Indian,Chinese
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Singapore,4,American,Other
+New Delhi,1,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Chinese,Chinese
+New Delhi,1,Bakery,North Indian
+Gurgaon,3,Other,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Ice Cream,North Indian
+New Delhi,1,Cafe,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Street Food,Fast Food
+Tagaytay City,3,Other,Other
+New Delhi,2,Chinese,Chinese
+Hyderabad,3,Other,Other
+Gurgaon,4,Italian,North Indian
+Nashik,3,North Indian,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,1,Other,Ice Cream
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Desserts,North Indian
+New Delhi,1,Fast Food,North Indian
+Dubuque,2,American,American
+New Delhi,2,Other,North Indian
+New Delhi,1,Bakery,Mughlai
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Fast Food,North Indian
+Bhubaneshwar,3,Other,North Indian
+Des Moines,3,American,Other
+New Delhi,1,Raw Meats,Mithai
+New Delhi,3,Cafe,North Indian
+New Delhi,3,Cafe,Other
+Amritsar,2,North Indian,North Indian
+New Delhi,1,Mithai,North Indian
+Gurgaon,4,Continental,North Indian
+New Delhi,3,North Indian,North Indian
+Gurgaon,1,Other,North Indian
+New Delhi,3,Other,Chinese
+New Delhi,1,Mithai,North Indian
+Sharjah,4,Chinese,Other
+New Delhi,1,Chinese,Bakery
+Noida,2,Fast Food,North Indian
+Faridabad,1,Fast Food,Fast Food
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Mithai,North Indian
+Noida,3,Chinese,North Indian
+New Delhi,1,Pizza,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Street Food,Chinese
+New Delhi,2,Bakery,North Indian
+New Delhi,1,Ice Cream,Fast Food
+New Delhi,1,Pizza,North Indian
+New Delhi,3,North Indian,North Indian
+Rest of Hawaii,3,Burger,Other
+Gainesville,1,Other,Other
+Noida,2,American,North Indian
+Noida,1,North Indian,Chinese
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,1,Cafe,Fast Food
+Gurgaon,1,Bakery,Street Food
+New Delhi,2,North Indian,North Indian
+Princeton,4,Other,Other
+Aurangabad,2,Cafe,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Mughlai,Mithai
+New Delhi,1,North Indian,Other
+New Delhi,2,Bakery,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Other,North Indian
+Gurgaon,1,Bakery,North Indian
+New Delhi,1,North Indian,North Indian
+Nashik,3,Italian,North Indian
+Gurgaon,2,Bakery,North Indian
+Patna,2,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+Gurgaon,4,North Indian,Other
+Boise,4,American,Other
+New Delhi,1,Street Food,North Indian
+Puducherry,3,Pizza,North Indian
+New Delhi,4,North Indian,Other
+Davenport,2,Italian,Other
+New Delhi,1,Chinese,Chinese
+New Delhi,1,Chinese,North Indian
+New Delhi,2,Other,North Indian
+New Delhi,2,South Indian,North Indian
+Rest of Hawaii,2,American,Other
+New Delhi,3,Mughlai,North Indian
+New Delhi,1,South Indian,Chinese
+New Delhi,1,Cafe,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,2,American,North Indian
+Wellington City,3,Cafe,American
+Cedar Rapids/Iowa City,2,Pizza,Other
+New Delhi,1,North Indian,North Indian
+Phillip Island,2,Other,Other
+New Delhi,1,North Indian,North Indian
+Macon,1,Other,Other
+Noida,1,Other,Bakery
+Faridabad,2,American,North Indian
+Gurgaon,1,Bakery,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+Gurgaon,1,Fast Food,North Indian
+Mumbai,3,Italian,North Indian
+Gurgaon,3,Chinese,Other
+New Delhi,2,Chinese,North Indian
+Pensacola,1,Other,Other
+Gurgaon,2,Fast Food,North Indian
+New Delhi,1,Chinese,Chinese
+New Delhi,1,Ice Cream,Fast Food
+New Delhi,3,Italian,North Indian
+Gurgaon,1,North Indian,North Indian
+Noida,1,Bakery,Cafe
+Noida,1,Bakery,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,2,Other,North Indian
+New Delhi,1,Chinese,North Indian
+Noida,1,Chinese,North Indian
+Gurgaon,1,Ice Cream,North Indian
+New Delhi,2,Burger,American
+Gurgaon,2,North Indian,North Indian
+Rest of Hawaii,4,Other,Other
+New Delhi,2,Pizza,North Indian
+New Delhi,2,Bakery,North Indian
+Gurgaon,1,Burger,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Bakery,Cafe
+New Delhi,1,Bakery,Fast Food
+Jakarta,3,Other,Other
+New Delhi,1,North Indian,North Indian
+Indore,4,Italian,North Indian
+Orlando,3,Other,Other
+Gurgaon,2,Other,North Indian
+New Delhi,2,Other,Bakery
+New Delhi,1,Desserts,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Fast Food,Chinese
+New Delhi,1,Fast Food,Fast Food
+Patna,2,North Indian,North Indian
+Balingup,2,Other,Other
+New Delhi,1,Bakery,Chinese
+New Delhi,1,Biryani,Cafe
+Noida,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+Ankara,3,Other,Other
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,Cafe,North Indian
+New Delhi,1,Other,North Indian
+New Delhi,2,Fast Food,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Cafe,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,South Indian,North Indian
+New Delhi,1,Biryani,North Indian
+Dubuque,2,American,American
+Noida,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+Noida,1,Continental,North Indian
+Noida,2,Pizza,Cafe
+Noida,2,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,North Indian,North Indian
+Ranchi,1,Fast Food,North Indian
+New Delhi,1,Chinese,Other
+New Delhi,1,Desserts,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Chinese,Fast Food
+New Delhi,1,Bakery,North Indian
+New Delhi,3,Other,North Indian
+New Delhi,2,Biryani,North Indian
+Ghaziabad,1,North Indian,North Indian
+Faridabad,1,Mithai,North Indian
+New Delhi,1,Fast Food,North Indian
+Mumbai,3,Other,North Indian
+New Delhi,2,North Indian,Chinese
+Noida,1,Ice Cream,North Indian
+New Delhi,3,North Indian,North Indian
+Gurgaon,1,North Indian,North Indian
+Gurgaon,1,Fast Food,North Indian
+New Delhi,4,Continental,Other
+New Delhi,2,North Indian,North Indian
+Noida,1,North Indian,Cafe
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Bakery,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,1,North Indian,Street Food
+New Delhi,1,North Indian,Bakery
+New Delhi,1,South Indian,North Indian
+New Delhi,1,Cafe,Fast Food
+New Delhi,2,Raw Meats,North Indian
+New Delhi,2,Mughlai,North Indian
+New Delhi,2,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,Fast Food
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,Biryani,North Indian
+New Delhi,2,Chinese,Cafe
+Coimbatore,2,North Indian,Cafe
+New Delhi,2,Mughlai,North Indian
+Noida,2,North Indian,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Street Food,Bakery
+New Delhi,2,Chinese,North Indian
+Inner City,4,Other,Other
+Noida,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Noida,1,North Indian,Mithai
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Bakery,Cafe
+Noida,1,Mithai,North Indian
+New Delhi,1,Mithai,Mithai
+Noida,3,North Indian,North Indian
+Albany,2,Chinese,Other
+Gurgaon,1,Cafe,North Indian
+New Delhi,2,Mughlai,North Indian
+Gurgaon,3,Chinese,Other
+New Delhi,1,North Indian,North Indian
+Dalton,1,Italian,American
+New Delhi,1,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,3,North Indian,Continental
+Chennai,2,Continental,North Indian
+New Delhi,1,Bakery,North Indian
+Dubuque,3,Other,American
+New Delhi,1,Chinese,Chinese
+New Delhi,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Chinese,Fast Food
+Dehradun,4,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Chinese,Chinese
+Gurgaon,1,Desserts,Bakery
+Gurgaon,1,North Indian,North Indian
+New Delhi,1,Bakery,Bakery
+New Delhi,3,North Indian,North Indian
+Coimbatore,3,Other,North Indian
+Ludhiana,3,Other,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,1,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Desserts,North Indian
+Taguig City,2,Cafe,Other
+New Delhi,2,Mughlai,North Indian
+Doha,4,Other,Other
+New Delhi,1,North Indian,North Indian
+Noida,1,Raw Meats,North Indian
+Vadodara,3,Other,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,North Indian,Chinese
+Faridabad,2,Chinese,North Indian
+Colombo,4,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,4,Other,Other
+New Delhi,1,Mughlai,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,2,Cafe,North Indian
+Gurgaon,2,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+Mangalore,1,Desserts,North Indian
+New Delhi,4,Other,Other
+Noida,2,North Indian,North Indian
+New Delhi,2,Bakery,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,1,Other,Other
+Bangalore,3,North Indian,Other
+Faridabad,1,Fast Food,Bakery
+New Delhi,1,Fast Food,Fast Food
+Birmingham,2,Other,Other
+Noida,1,Fast Food,North Indian
+Patna,4,North Indian,North Indian
+Dubai,3,Other,American
+Birmingham,2,Other,Other
+New Delhi,1,North Indian,Chinese
+Nashik,3,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,1,Mughlai,North Indian
+Gurgaon,3,Other,Other
+New Delhi,1,Bakery,Bakery
+Gurgaon,1,Street Food,North Indian
+Noida,1,Ice Cream,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,1,South Indian,North Indian
+Agra,3,North Indian,North Indian
+New Delhi,1,North Indian,Fast Food
+Chennai,1,Cafe,North Indian
+New Delhi,2,Cafe,Cafe
+Lucknow,4,North Indian,North Indian
+Gurgaon,4,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+Jakarta,3,Other,Other
+New Delhi,2,American,North Indian
+Bras�_lia,3,Other,Other
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Fast Food,Chinese
+New Delhi,1,Street Food,Street Food
+New Delhi,3,Chinese,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,North Indian,Street Food
+New Delhi,1,South Indian,North Indian
+New Delhi,2,Chinese,Other
+Noida,1,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Street Food,Raw Meats
+Edinburgh,2,Other,Other
+New Delhi,1,Fast Food,Bakery
+New Delhi,1,Chinese,North Indian
+Lakes Entrance,1,Other,Other
+New Delhi,4,Chinese,Italian
+New Delhi,1,North Indian,Chinese
+New Delhi,3,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,Other,North Indian
+New Delhi,1,Fast Food,Fast Food
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,1,Chinese,Bakery
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+Agra,2,North Indian,North Indian
+Hepburn Springs,2,Cafe,Other
+New Delhi,1,South Indian,Fast Food
+New Delhi,2,American,North Indian
+New Delhi,1,Fast Food,Fast Food
+New Delhi,4,North Indian,Other
+Pretoria,4,Other,Cafe
+Mumbai,3,Street Food,North Indian
+Gurgaon,2,Other,North Indian
+New Delhi,1,Street Food,Street Food
+Gurgaon,2,Biryani,North Indian
+New Delhi,1,North Indian,Ice Cream
+Noida,1,North Indian,North Indian
+Vadodara,2,Cafe,Cafe
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Other,Bakery
+New Delhi,2,Chinese,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,4,Cafe,Other
+Gurgaon,1,Other,North Indian
+Faridabad,2,North Indian,North Indian
+New Delhi,1,North Indian,Bakery
+New Delhi,3,North Indian,North Indian
+Gurgaon,2,Other,North Indian
+Pensacola,2,Italian,Other
+New Delhi,1,North Indian,Fast Food
+New Delhi,1,Bakery,North Indian
+Faridabad,2,Cafe,North Indian
+New Delhi,1,Ice Cream,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,2,Chinese,North Indian
+Chennai,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+Rio de Janeiro,4,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,4,Chinese,Other
+Gurgaon,1,Street Food,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Bakery,North Indian
+New Delhi,2,Pizza,Cafe
+New Delhi,1,Chinese,Other
+Noida,2,North Indian,Cafe
+Savannah,3,American,Other
+Gurgaon,2,Biryani,North Indian
+New Delhi,1,South Indian,Raw Meats
+New Delhi,1,North Indian,North Indian
+Gurgaon,3,Other,North Indian
+Tampa Bay,2,American,Other
+New Delhi,1,Street Food,North Indian
+Macon,2,Pizza,Other
+Noida,1,Bakery,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,North Indian,Fast Food
+New Delhi,2,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Raw Meats,North Indian
+Gurgaon,3,North Indian,Other
+New Delhi,4,Other,North Indian
+Noida,1,South Indian,North Indian
+New Delhi,1,Chinese,Bakery
+New Delhi,2,Cafe,Bakery
+Noida,3,Fast Food,North Indian
+Bangalore,3,Other,Continental
+New Delhi,1,Desserts,Bakery
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Bakery,Bakery
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,Cafe,North Indian
+New Delhi,1,Mughlai,North Indian
+Puducherry,1,Bakery,North Indian
+Noida,2,Continental,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,1,Cafe,North Indian
+Gurgaon,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+Pocatello,1,Burger,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Pizza,North Indian
+New Delhi,4,Desserts,North Indian
+Gurgaon,2,Other,North Indian
+New Delhi,1,Raw Meats,North Indian
+Faridabad,3,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Mughlai,North Indian
+Gurgaon,1,Ice Cream,Fast Food
+Macon,2,American,Other
+New Delhi,3,North Indian,North Indian
+Noida,2,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+New Delhi,1,Mughlai,North Indian
+Gurgaon,3,Chinese,Continental
+New Delhi,4,Continental,Other
+Noida,2,Biryani,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,2,Chinese,Cafe
+New Delhi,1,Chinese,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+Columbus,2,Chinese,American
+Noida,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+Gurgaon,2,Desserts,North Indian
+New Delhi,1,Other,North Indian
+Noida,1,North Indian,Chinese
+New Delhi,1,Mithai,Mithai
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,Chinese
+New Delhi,2,North Indian,North Indian
+Rest of Hawaii,1,American,Other
+New Delhi,1,Mithai,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Mithai,Chinese
+Allahabad,3,American,North Indian
+New Delhi,2,Other,North Indian
+New Delhi,2,North Indian,North Indian
+Macon,2,American,Other
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Chinese,North Indian
+Bhopal,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,Fast Food
+New Delhi,1,Street Food,North Indian
+New Delhi,1,Chinese,Fast Food
+New Delhi,1,Mithai,South Indian
+Noida,1,Chinese,North Indian
+Gurgaon,2,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Street Food,Chinese
+New Delhi,1,Bakery,North Indian
+New Delhi,4,North Indian,Other
+New Delhi,1,Fast Food,Fast Food
+New Delhi,1,North Indian,Fast Food
+New Delhi,1,Chinese,North Indian
+New Delhi,3,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,Fast Food
+Noida,2,Other,North Indian
+Dubuque,1,Other,Other
+New Delhi,3,Cafe,Other
+New Delhi,2,North Indian,Other
+New Delhi,1,Fast Food,Chinese
+New Delhi,1,Fast Food,Chinese
+New Delhi,1,Fast Food,Fast Food
+New Delhi,1,Ice Cream,North Indian
+New Delhi,1,Chinese,South Indian
+Jaipur,3,Cafe,Cafe
+Chennai,3,South Indian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,2,Pizza,North Indian
+Faridabad,1,Mithai,North Indian
+New Delhi,2,North Indian,North Indian
+Bras�_lia,2,Fast Food,Other
+New Delhi,2,American,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Chinese,Fast Food
+Gurgaon,2,Bakery,North Indian
+New Delhi,1,Pizza,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Pretoria,4,Other,Burger
+New Delhi,2,Chinese,North Indian
+Pensacola,3,Burger,Other
+Ahmedabad,3,Cafe,North Indian
+New Delhi,1,Chinese,North Indian
+Gurgaon,1,Fast Food,South Indian
+New Delhi,2,Bakery,Cafe
+Noida,2,American,North Indian
+New Delhi,2,Chinese,North Indian
+Bandung,3,Cafe,Other
+New Delhi,1,South Indian,North Indian
+Faridabad,2,Cafe,North Indian
+New Delhi,1,Other,Fast Food
+New Delhi,1,Fast Food,North Indian
+Valdosta,3,Other,Other
+Gurgaon,2,Continental,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,3,North Indian,Italian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,2,South Indian,North Indian
+New Delhi,1,Desserts,Bakery
+New Delhi,1,Bakery,North Indian
+Noida,1,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Cafe,Chinese
+New Delhi,2,North Indian,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,North Indian,North Indian
+New Delhi,2,Other,North Indian
+Noida,1,Bakery,North Indian
+Nashik,3,North Indian,North Indian
+Aurangabad,2,North Indian,North Indian
+New Delhi,1,Street Food,South Indian
+New Delhi,2,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+Mysore,3,Italian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Pizza,North Indian
+Faridabad,1,Bakery,North Indian
+Pasig City,3,Other,Other
+New Delhi,2,Burger,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Bakery,Bakery
+New Delhi,3,Continental,Continental
+Faridabad,2,Mughlai,North Indian
+Noida,1,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Indore,3,Cafe,North Indian
+New Delhi,1,Fast Food,Fast Food
+New Delhi,2,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+Gurgaon,4,Continental,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,Chinese
+New Delhi,3,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,Bakery
+Faridabad,1,South Indian,Bakery
+New Delhi,1,Street Food,North Indian
+Gurgaon,1,North Indian,North Indian
+Gurgaon,3,Other,Continental
+Johannesburg,4,Continental,Other
+New Delhi,2,Cafe,Italian
+Tampa Bay,3,Other,Other
+New Delhi,1,Other,North Indian
+New Delhi,1,North Indian,North Indian
+Goa,4,Other,North Indian
+Faridabad,1,Mithai,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,2,Continental,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+Sioux City,1,American,American
+New Delhi,1,Bakery,Ice Cream
+Noida,1,Bakery,North Indian
+Albany,1,Other,Other
+Savannah,3,Burger,Other
+Gurgaon,2,Burger,North Indian
+New Delhi,1,Fast Food,Desserts
+Noida,2,Biryani,North Indian
+Noida,1,Fast Food,North Indian
+New Delhi,2,North Indian,Chinese
+New Delhi,2,Continental,North Indian
+New Delhi,2,North Indian,North Indian
+Gurgaon,1,Other,Fast Food
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+Gurgaon,2,Chinese,North Indian
+Gurgaon,2,North Indian,North Indian
+Jaipur,3,Italian,Cafe
+Noida,2,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Fast Food,Street Food
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Desserts,Chinese
+Gurgaon,1,Mithai,North Indian
+New Delhi,1,North Indian,North Indian
+Boise,1,American,Other
+Noida,3,North Indian,North Indian
+Gurgaon,2,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+Gainesville,1,Other,Other
+Athens,1,Other,Other
+New Delhi,2,North Indian,North Indian
+Jakarta,3,Cafe,Other
+Gurgaon,2,Pizza,North Indian
+Noida,1,North Indian,Cafe
+Noida,1,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,South Indian,South Indian
+Nagpur,2,Cafe,North Indian
+Orlando,3,Other,Other
+New Delhi,4,Chinese,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Bakery,Chinese
+Des Moines,2,American,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Street Food,Fast Food
+Gurgaon,2,Bakery,North Indian
+Singapore,4,Other,Other
+New Delhi,1,Other,Fast Food
+New Delhi,1,Pizza,North Indian
+Ankara,3,Other,Other
+New Delhi,2,North Indian,North Indian
+Noida,2,Bakery,Chinese
+New Delhi,1,South Indian,Chinese
+Noida,1,North Indian,South Indian
+New Delhi,1,North Indian,Fast Food
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Mithai,North Indian
+Mayfield,2,Other,Other
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,North Indian,North Indian
+Rest of Hawaii,1,Other,Other
+Gurgaon,3,Italian,Other
+New Delhi,1,Chinese,North Indian
+Faridabad,3,North Indian,North Indian
+Pretoria,3,Cafe,Street Food
+New Delhi,1,North Indian,North Indian
+Gurgaon,1,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,2,Mughlai,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Fast Food,Chinese
+Gurgaon,1,Raw Meats,North Indian
+New Delhi,3,Chinese,North Indian
+New Delhi,1,Fast Food,North Indian
+Cape Town,3,Burger,Other
+New Delhi,1,Mughlai,Fast Food
+New Delhi,2,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Mughlai,North Indian
+New Delhi,1,Chinese,North Indian
+Faridabad,1,North Indian,North Indian
+Puducherry,3,Cafe,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,Street Food,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,South Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,1,Chinese,North Indian
+New Delhi,2,Continental,Mughlai
+New Delhi,2,Cafe,Cafe
+Patna,1,South Indian,North Indian
+Macon,1,Other,Other
+New Delhi,3,Fast Food,Other
+Noida,1,North Indian,North Indian
+Gurgaon,4,Other,North Indian
+Indore,2,Cafe,Cafe
+New Delhi,1,Chinese,North Indian
+Noida,1,Bakery,North Indian
+New Delhi,2,Other,North Indian
+Gurgaon,1,North Indian,Bakery
+Doha,3,Other,Other
+Gurgaon,2,Mughlai,North Indian
+New Delhi,3,Other,North Indian
+Chennai,2,Other,North Indian
+Gurgaon,4,Other,North Indian
+Gurgaon,1,North Indian,Fast Food
+Augusta,1,Other,Other
+Edinburgh,2,Other,Other
+New Delhi,1,Chinese,Street Food
+Waterloo,2,Burger,Other
+New Delhi,1,Biryani,North Indian
+New Delhi,1,Mughlai,Bakery
+Gurgaon,2,North Indian,North Indian
+Noida,1,Desserts,North Indian
+New Delhi,1,Desserts,North Indian
+New Delhi,1,Fast Food,Street Food
+New Delhi,1,Ice Cream,North Indian
+New Delhi,3,Chinese,North Indian
+Mangalore,2,South Indian,Chinese
+New Delhi,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Cafe,North Indian
+New Delhi,2,South Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,1,Bakery,North Indian
+Gurgaon,2,Continental,North Indian
+New Delhi,2,Italian,North Indian
+New Delhi,2,Burger,North Indian
+New Delhi,1,Desserts,North Indian
+Gurgaon,1,Desserts,North Indian
+New Delhi,1,Other,Chinese
+New Delhi,2,Italian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,1,Desserts,North Indian
+New Delhi,2,Cafe,Cafe
+Gurgaon,3,Other,North Indian
+New Delhi,4,Continental,North Indian
+New Delhi,4,Other,North Indian
+New Delhi,1,Ice Cream,Fast Food
+Noida,2,North Indian,North Indian
+New Delhi,2,Cafe,Cafe
+Ahmedabad,3,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Pune,3,Other,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Other,North Indian
+New Delhi,2,North Indian,North Indian
+Faridabad,1,Desserts,North Indian
+Wellington City,3,Other,Cafe
+New Delhi,3,Continental,North Indian
+New Delhi,1,Bakery,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,2,Bakery,North Indian
+Ghaziabad,1,Ice Cream,North Indian
+Gurgaon,2,Continental,North Indian
+Gurgaon,2,Mughlai,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,1,North Indian,North Indian
+Noida,3,North Indian,North Indian
+Gurgaon,2,Bakery,Cafe
+New Delhi,1,Fast Food,Street Food
+New Delhi,3,North Indian,North Indian
+Augusta,2,American,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Noida,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,3,Chinese,North Indian
+New Delhi,1,Ice Cream,Fast Food
+Kochi,2,Chinese,Other
+Noida,1,Bakery,North Indian
+New Delhi,3,Chinese,North Indian
+Gurgaon,2,Other,North Indian
+Noida,2,North Indian,North Indian
+Auckland,1,Ice Cream,Desserts
+Noida,3,Italian,Other
+Noida,1,Ice Cream,Fast Food
+Gurgaon,1,Bakery,North Indian
+Gurgaon,2,North Indian,North Indian
+Indore,3,North Indian,North Indian
+Gurgaon,3,Cafe,Other
+New Delhi,2,North Indian,North Indian
+New Delhi,4,Cafe,Other
+Noida,1,Chinese,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,3,Chinese,North Indian
+Puducherry,4,Other,Continental
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,Pizza,North Indian
+Gurgaon,2,Bakery,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+Surat,2,Other,South Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Italian,North Indian
+Gainesville,1,Chinese,Other
+New Delhi,3,Cafe,Other
+New Delhi,4,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Pocatello,1,Other,Other
+New Delhi,2,North Indian,North Indian
+Gurgaon,1,Ice Cream,Bakery
+New Delhi,3,Italian,North Indian
+Chandigarh,1,Burger,North Indian
+Gurgaon,1,North Indian,North Indian
+New Delhi,3,Other,Cafe
+New Delhi,1,Ice Cream,Fast Food
+New Delhi,2,Bakery,North Indian
+New Delhi,3,Mughlai,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Dalton,1,Other,American
+New Delhi,2,North Indian,North Indian
+New Delhi,3,Italian,Other
+New Delhi,1,Raw Meats,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Faridabad,2,North Indian,North Indian
+Noida,2,North Indian,North Indian
+Singapore,3,Cafe,American
+Kolkata,2,Biryani,North Indian
+New Delhi,3,Cafe,North Indian
+New Delhi,1,Pizza,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,4,Other,Other
+Dubuque,2,American,American
+Noida,2,North Indian,North Indian
+Augusta,2,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,Bakery
+New Delhi,1,North Indian,North Indian
+Agra,2,Other,North Indian
+New Delhi,3,North Indian,North Indian
+Gurgaon,3,North Indian,Other
+Noida,1,Italian,North Indian
+New Delhi,1,North Indian,Bakery
+New Delhi,2,Fast Food,North Indian
+New Delhi,1,Mithai,North Indian
+Noida,2,North Indian,North Indian
+Augusta,3,American,Other
+Noida,2,American,North Indian
+Gurgaon,2,North Indian,North Indian
+Gurgaon,1,Fast Food,North Indian
+Nagpur,2,North Indian,Cafe
+New Delhi,4,American,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Chinese,North Indian
+Augusta,1,Other,Other
+New Delhi,2,Bakery,North Indian
+Pretoria,4,Other,Burger
+New Delhi,1,South Indian,North Indian
+New Delhi,2,Other,North Indian
+New Delhi,1,Chinese,Chinese
+Faridabad,2,Bakery,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,Cafe
+New Delhi,2,Chinese,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,4,Continental,North Indian
+New Delhi,1,Biryani,North Indian
+New Delhi,2,Street Food,Desserts
+Auckland,3,Cafe,Other
+New Delhi,2,North Indian,North Indian
+Gurgaon,1,Raw Meats,Cafe
+Faridabad,2,North Indian,North Indian
+New Delhi,1,North Indian,Fast Food
+New Delhi,1,Ice Cream,Bakery
+Faridabad,1,Bakery,North Indian
+New Delhi,1,Bakery,Bakery
+Kochi,1,Cafe,Other
+Dehradun,3,South Indian,Cafe
+New Delhi,3,North Indian,North Indian
+New Delhi,1,South Indian,North Indian
+Gurgaon,1,Street Food,North Indian
+New Delhi,2,Fast Food,Chinese
+New Delhi,2,South Indian,North Indian
+New Delhi,2,Cafe,Cafe
+Lorn,2,Other,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Fast Food,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,2,North Indian,North Indian
+Gurgaon,1,Fast Food,Bakery
+New Delhi,2,Chinese,North Indian
+New Delhi,2,North Indian,Chinese
+New Delhi,1,Fast Food,North Indian
+Agra,1,Cafe,North Indian
+New Delhi,4,Other,Other
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Mithai,Mughlai
+Colombo,2,Other,Other
+New Delhi,1,North Indian,North Indian
+Noida,2,Continental,North Indian
+New Delhi,1,Other,South Indian
+New Delhi,1,North Indian,Mithai
+New Delhi,2,Other,Chinese
+New Delhi,4,Continental,Other
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Chinese,Fast Food
+New Delhi,3,Continental,Continental
+New Delhi,3,American,Chinese
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Other,North Indian
+New Delhi,1,South Indian,South Indian
+New Delhi,1,Chinese,Fast Food
+Ghaziabad,1,Ice Cream,North Indian
+Rio de Janeiro,3,Other,Other
+New Delhi,2,Pizza,North Indian
+Abu Dhabi,3,Other,Other
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Cafe,Cafe
+New Delhi,3,Other,North Indian
+Surat,2,Other,South Indian
+Noida,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,3,Other,Cafe
+New Delhi,3,North Indian,Continental
+New Delhi,1,Other,Chinese
+Noida,1,Desserts,Cafe
+Noida,3,Other,Continental
+Ranchi,2,North Indian,North Indian
+Noida,1,North Indian,Chinese
+New Delhi,1,Mughlai,North Indian
+New Delhi,1,Cafe,North Indian
+Gurgaon,4,Other,North Indian
+Ankara,3,Other,Other
+New Delhi,2,South Indian,North Indian
+Noida,2,Burger,North Indian
+Manchester,3,Burger,Other
+Varanasi,3,Cafe,North Indian
+New Delhi,2,Fast Food,Cafe
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+Gurgaon,1,Chinese,North Indian
+New Delhi,2,North Indian,North Indian
+Kolkata,3,Continental,Other
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,Ice Cream
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,Italian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,Mithai
+Noida,1,Ice Cream,Ice Cream
+New Delhi,1,North Indian,North Indian
+Noida,2,North Indian,North Indian
+Tangerang,3,Other,Other
+Noida,3,North Indian,North Indian
+Pocatello,2,American,Other
+New Delhi,2,Fast Food,Bakery
+New Delhi,1,Bakery,Street Food
+Colombo,3,American,Other
+New Delhi,1,Cafe,North Indian
+New Delhi,1,Mughlai,North Indian
+Gurgaon,2,North Indian,North Indian
+Bangalore,2,Bakery,Pizza
+New Delhi,2,North Indian,North Indian
+New Delhi,2,Fast Food,North Indian
+Gurgaon,2,Biryani,North Indian
+Noida,2,Mughlai,North Indian
+Kochi,2,Cafe,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Chinese,South Indian
+New Delhi,2,North Indian,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Mughlai,Bakery
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+S��o Paulo,4,Other,Other
+New Delhi,3,North Indian,Cafe
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Cafe,Fast Food
+New Delhi,1,North Indian,North Indian
+Winchester Bay,2,Burger,Other
+Lucknow,3,Other,Cafe
+New Delhi,2,North Indian,North Indian
+Pocatello,1,Chinese,Other
+Gurgaon,2,North Indian,North Indian
+Noida,1,North Indian,North Indian
+Gurgaon,4,North Indian,North Indian
+New Delhi,2,Bakery,North Indian
+Santa Rosa,3,Cafe,Other
+New Delhi,4,North Indian,North Indian
+Noida,2,North Indian,Cafe
+New Delhi,3,Continental,North Indian
+New Delhi,1,Ice Cream,Other
+Noida,1,Ice Cream,Other
+New Delhi,3,Italian,North Indian
+Mumbai,2,Pizza,Cafe
+Noida,1,Fast Food,Fast Food
+Noida,2,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+Mangalore,4,North Indian,North Indian
+New Delhi,1,Ice Cream,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Ice Cream,North Indian
+Manchester,2,American,Other
+New Delhi,2,North Indian,Bakery
+Noida,1,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,2,Cafe,North Indian
+New Delhi,1,Bakery,North Indian
+Gurgaon,4,Chinese,Other
+New Delhi,3,Continental,American
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Pizza,North Indian
+Noida,2,North Indian,North Indian
+Nagpur,2,Fast Food,Cafe
+Dalton,3,Other,Other
+New Delhi,2,Cafe,Cafe
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+Dubuque,1,Other,Other
+New Delhi,1,Street Food,North Indian
+Noida,1,Bakery,North Indian
+Gurgaon,2,Italian,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Mithai,Bakery
+New Delhi,1,Fast Food,North Indian
+Gurgaon,2,Bakery,North Indian
+Dehradun,3,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,1,Fast Food,Chinese
+New Delhi,3,North Indian,North Indian
+New Delhi,3,Mughlai,North Indian
+Noida,1,Cafe,Other
+Noida,1,North Indian,North Indian
+Augusta,3,Other,Other
+Noida,3,North Indian,North Indian
+New Delhi,2,Cafe,Cafe
+Gurgaon,4,North Indian,North Indian
+Gurgaon,3,North Indian,Chinese
+New Delhi,2,North Indian,North Indian
+Amritsar,2,North Indian,North Indian
+New Delhi,3,Cafe,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,3,Bakery,North Indian
+New Delhi,2,Bakery,Bakery
+New Delhi,2,Fast Food,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Fast Food,Fast Food
+Edinburgh,3,American,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,3,North Indian,North Indian
+Cape Town,4,Other,Other
+Noida,2,Chinese,North Indian
+New Delhi,1,Mithai,North Indian
+Rio de Janeiro,4,Other,Other
+New Delhi,2,North Indian,North Indian
+Gurgaon,2,Other,North Indian
+New Delhi,2,Fast Food,North Indian
+New Delhi,1,Chinese,North Indian
+Noida,2,North Indian,North Indian
+Abu Dhabi,4,Italian,Other
+New Delhi,1,Chinese,North Indian
+Noida,1,Raw Meats,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,3,North Indian,North Indian
+Doha,4,American,Other
+New Delhi,4,North Indian,American
+New Delhi,3,Other,North Indian
+New Delhi,3,Italian,Cafe
+New Delhi,2,Chinese,American
+London,4,Chinese,Other
+Gurgaon,1,North Indian,North Indian
+Gurgaon,1,Bakery,North Indian
+New Delhi,2,Ice Cream,North Indian
+New Delhi,1,Mughlai,Chinese
+Noida,1,Fast Food,Fast Food
+Noida,1,Raw Meats,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+Gurgaon,1,Ice Cream,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Other,North Indian
+Pocatello,1,Other,Other
+Davenport,2,Chinese,Other
+New Delhi,1,Bakery,Fast Food
+Macedon,2,Cafe,Other
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Jakarta,3,Cafe,Other
+Chandigarh,3,Other,North Indian
+Cedar Rapids/Iowa City,1,Burger,Other
+New Delhi,1,South Indian,Chinese
+New Delhi,1,North Indian,Chinese
+New Delhi,3,Other,Other
+New Delhi,1,Bakery,Chinese
+New Delhi,1,Raw Meats,Bakery
+New Delhi,1,Fast Food,North Indian
+New Delhi,3,Other,Other
+New Delhi,1,Fast Food,North Indian
+Abu Dhabi,4,American,American
+Boise,1,Other,Other
+Noida,1,Ice Cream,North Indian
+Noida,2,American,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Noida,2,Mithai,North Indian
+Gurgaon,1,South Indian,North Indian
+New Delhi,2,North Indian,Cafe
+Coimbatore,2,Continental,South Indian
+New Delhi,2,North Indian,North Indian
+Faridabad,1,North Indian,Chinese
+Gurgaon,4,Other,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Desserts,North Indian
+Boise,2,American,Other
+New Delhi,1,North Indian,North Indian
+New Delhi,4,Chinese,Other
+Gurgaon,4,Other,North Indian
+New Delhi,4,Continental,Chinese
+Gurgaon,1,Ice Cream,North Indian
+New Delhi,1,North Indian,Fast Food
+New Delhi,1,Street Food,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Ice Cream,Bakery
+Kanpur,1,Cafe,North Indian
+New Delhi,1,Desserts,Bakery
+New Delhi,2,North Indian,North Indian
+Macon,2,Other,Other
+Gurgaon,1,Burger,North Indian
+Mumbai,3,Cafe,Cafe
+New Delhi,2,American,North Indian
+Gurgaon,3,Italian,North Indian
+New Delhi,2,Chinese,North Indian
+New Delhi,1,Street Food,North Indian
+Pensacola,3,Other,Other
+Gurgaon,2,Cafe,North Indian
+Bangalore,2,American,North Indian
+Noida,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Fast Food,Burger
+Noida,2,North Indian,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,3,North Indian,Italian
+New Delhi,1,Mithai,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,Continental,North Indian
+New Delhi,1,Street Food,North Indian
+New Delhi,2,North Indian,North Indian
+Agra,3,Chinese,North Indian
+New Delhi,1,Fast Food,North Indian
+New Delhi,1,Chinese,North Indian
+Jaipur,2,Continental,Cafe
+New Delhi,2,North Indian,North Indian
+New Delhi,1,Fast Food,Fast Food
+Guwahati,2,Continental,Cafe
+New Delhi,2,Fast Food,North Indian
+New Delhi,3,North Indian,North Indian
+Faridabad,3,Chinese,North Indian
+Gurgaon,3,Bakery,Other
+New Delhi,1,Bakery,Street Food
+Chandigarh,3,North Indian,Other
+Gurgaon,1,Chinese,North Indian
+New Delhi,4,Italian,North Indian
+Gurgaon,2,Pizza,North Indian
+Albany,3,Other,Other
+Gurgaon,2,Chinese,North Indian
+New Delhi,1,Mughlai,North Indian
+New Delhi,2,North Indian,Bakery
+New Delhi,1,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+New Delhi,1,Mithai,North Indian
+New Delhi,3,North Indian,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,2,North Indian,North Indian
+Pune,2,Italian,North Indian
+Vadodara,3,North Indian,North Indian
+New Delhi,1,Street Food,North Indian
+Colombo,3,Cafe,Other
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Ice Cream,Chinese
+New Delhi,3,North Indian,North Indian
+Noida,2,Mughlai,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,2,South Indian,Cafe
+Gurgaon,2,North Indian,North Indian
+New Delhi,1,Other,Other
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,North Indian
+Noida,2,Chinese,North Indian
+New Delhi,1,Chinese,Fast Food
+Faridabad,1,Fast Food,North Indian
+Gurgaon,2,Cafe,North Indian
+New Delhi,1,North Indian,Bakery
+Gurgaon,1,Fast Food,Cafe
+Noida,3,Mughlai,North Indian
+Goa,3,Other,North Indian
+Birmingham,3,Other,Other
+Faridabad,1,North Indian,North Indian
+Noida,1,North Indian,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,2,Fast Food,Cafe
+Gurgaon,3,Continental,Continental
+Macon,1,Other,Other
+New Delhi,1,Mughlai,North Indian
+Noida,2,North Indian,North Indian
+Gurgaon,3,North Indian,Continental
+New Delhi,1,North Indian,North Indian
+New Delhi,2,Bakery,North Indian
+New Delhi,2,South Indian,Cafe
+Gurgaon,1,Bakery,North Indian
+Ranchi,3,North Indian,North Indian
+Indore,2,Cafe,Cafe
+Gurgaon,1,North Indian,Bakery
+Singapore,3,Other,Other
+New Delhi,1,Bakery,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,North Indian,Chinese
+Noida,2,North Indian,North Indian
+Kochi,2,Other,Other
+New Delhi,2,Chinese,North Indian
+Faridabad,1,Bakery,Street Food
+Puducherry,4,Other,North Indian
+New Delhi,3,North Indian,Italian
+New Delhi,1,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,2,North Indian,Pizza
+New Delhi,1,Mithai,North Indian
+Davenport,2,American,Other
+Noida,1,Fast Food,Ice Cream
+New Delhi,1,Mithai,Chinese
+New Delhi,3,American,North Indian
+New Delhi,3,North Indian,North Indian
+New Delhi,1,Chinese,Chinese
+New Delhi,1,Cafe,North Indian
+New Delhi,2,Pizza,North Indian
+New Delhi,2,Pizza,North Indian
+Noida,1,Bakery,North Indian
+Noida,4,American,North Indian
+New Delhi,1,Cafe,Street Food
+Gurgaon,2,North Indian,North Indian
+New Delhi,3,North Indian,Italian
+Noida,2,North Indian,North Indian
+Pretoria,3,Other,Street Food
+Gurgaon,2,North Indian,North Indian
+Gurgaon,1,Bakery,North Indian
+Noida,3,North Indian,North Indian
+Faridabad,1,Bakery,North Indian
+New Delhi,1,South Indian,Bakery
+Noida,2,Pizza,North Indian
+New Delhi,1,Raw Meats,North Indian
+New Delhi,4,Other,Other
+New Delhi,4,North Indian,North Indian
+Noida,1,Fast Food,North Indian
+New Delhi,1,American,North Indian
+New Delhi,1,Fast Food,North Indian
+Gurgaon,3,North Indian,Other
+New Delhi,3,North Indian,North Indian
+Orlando,3,Other,Other
+New Delhi,1,Burger,Chinese
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Cafe,Bakery
+New Delhi,1,Other,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,North Indian
+Kochi,3,Italian,Other
+Kochi,1,Other,North Indian
+Gurgaon,1,Bakery,Bakery
+Noida,2,North Indian,North Indian
+Gurgaon,2,North Indian,North Indian
+Gurgaon,2,Bakery,North Indian
+Gurgaon,2,Other,North Indian
+Goa,4,Other,Other
+Doha,4,Other,Other
+New Delhi,1,Chinese,North Indian
+Gurgaon,1,Bakery,North Indian
+Noida,1,Chinese,North Indian
+Faridabad,3,North Indian,North Indian
+New Delhi,1,Bakery,Chinese
+New Delhi,4,Other,Other
+Gurgaon,2,Italian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Bakery,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,3,Bakery,North Indian
+New Delhi,2,North Indian,North Indian
+New Delhi,1,North Indian,South Indian
+New Delhi,1,Raw Meats,North Indian
+New Delhi,1,South Indian,North Indian
+New Delhi,3,American,Italian
+Noida,2,Biryani,North Indian
+New Delhi,2,North Indian,Fast Food
+New Delhi,1,Chinese,North Indian
+New Delhi,1,Mughlai,North Indian
+Patna,3,North Indian,North Indian
+New Delhi,1,Chinese,North Indian
+New Delhi,2,Chinese,North Indian
+Yorkton,2,Other,Other
+New Delhi,2,Chinese,Mughlai
+New Delhi,1,Mithai,North Indian
+New Delhi,1,Cafe,North Indian
+New Delhi,3,North Indian,Cafe
+Gurgaon,1,Chinese,North Indian
+New Delhi,1,Street Food,North Indian
+Kolkata,3,North Indian,North Indian
+Goa,4,Other,Other
+New Delhi,3,Italian,North Indian
+Goa,4,North Indian,North Indian
+Gurgaon,3,Cafe,Other
+Noida,3,Continental,North Indian
+New Delhi,4,North Indian,Other
+New Delhi,1,Desserts,North Indian
+New Delhi,3,Chinese,American
+New Delhi,1,Ice Cream,Ice Cream
+Gurgaon,1,North Indian,Mithai
+Gurgaon,3,Other,North Indian
+Aurangabad,2,Other,North Indian
+New Delhi,2,Fast Food,North Indian
