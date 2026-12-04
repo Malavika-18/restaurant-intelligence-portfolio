@@ -75,7 +75,12 @@ def build_clustered_map(
     """Create an interactive Folium MarkerCluster map (sampled for fast rendering)."""
     n = min(sample_n, len(geo_df))
     sample_df = geo_df.sample(n=n, random_state=random_state)
-    m = folium.Map(location=[28.6139, 77.2090], zoom_start=4, tiles="CartoDB positron")
+    m = folium.Map(
+        location=[28.6139, 77.2090],
+        zoom_start=4,
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012",
+    )
     cluster = MarkerCluster(name="Restaurants (Sampled)").add_to(m)
 
     for row in sample_df.itertuples(index=False):
@@ -97,7 +102,12 @@ def build_clustered_map(
 
 def build_density_heatmap(geo_df: pd.DataFrame, output_html: str | Path) -> int:
     """Create an interactive Folium HeatMap using all valid coordinates."""
-    m = folium.Map(location=[28.6139, 77.2090], zoom_start=4, tiles="CartoDB positron")
+    m = folium.Map(
+        location=[28.6139, 77.2090],
+        zoom_start=4,
+        tiles="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+        attr="Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012",
+    )
     heat_data = geo_df[["Latitude", "Longitude"]].values.tolist()
     HeatMap(heat_data, radius=10, blur=12, min_opacity=0.35).add_to(m)
     m.save(str(output_html))
